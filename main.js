@@ -385,3 +385,14 @@ window.PMOrder = (function () {
     updateBadge();
     return { read, add, setQty, remove, clear, count, orderUrl };
 })();
+
+// Product pages: the sticky bar's "Order now" jumps to the order box, so hide it while that box is on screen.
+(function () {
+    const box = document.getElementById('order');
+    const btn = document.querySelector('.pd-subnav a[href="#order"]');
+    if (!box || !btn || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(([entry]) => {
+        btn.closest('.pd-subnav').toggleAttribute('data-order-in-view', entry.isIntersecting);
+        if (entry.isIntersecting) btn.setAttribute('tabindex', '-1'); else btn.removeAttribute('tabindex');
+    }).observe(box);
+})();
