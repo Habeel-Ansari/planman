@@ -141,6 +141,8 @@ const sandbox = { window: {} };
 vm.createContext(sandbox);
 vm.runInContext(read('data/products.js'), sandbox);
 vm.runInContext(read('data/product-details.js'), sandbox);
+vm.runInContext(read('data/use-cases.js'), sandbox);
+const USE_CASES = sandbox.window.USE_CASE_DETAILS || {};
 const { PRODUCTS, BRANDS, CATEGORIES, CATEGORY_ART, PRODUCT_DETAILS } = sandbox.window;
 const COLLECTIONS = sandbox.window.COLLECTIONS || {};
 // Smaller copies of each product photo (assets/products/<id>-400.webp / -600.webp, made when the photo is wider)
@@ -718,7 +720,7 @@ ${head}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=3">
+    <link rel="stylesheet" href="../product.css?v=4">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
@@ -814,11 +816,13 @@ ${d.specNote ? `            <p class="pd-note">${e(d.specNote)}</p>\n` : ''}    
 
     <section class="section" id="use-cases">
         <div class="container">
-            <div class="pd-use reveal-stagger">
+            <div class="pd-use${USE_CASES[p.id] ? ' has-details' : ''} reveal-stagger">
                 <div class="card">
                     <span class="eyebrow">Use cases</span>
                     <h2>What it's built for</h2>
-                    <ul class="pd-chips">${d.useCases.map((u) => `<li>${e(u)}</li>`).join('')}</ul>
+                    ${USE_CASES[p.id]
+                      ? `<ul class="pd-uses">${USE_CASES[p.id].map(([t, txt]) => `<li><h3>${e(t)}</h3><p>${e(txt)}</p></li>`).join('')}</ul>`
+                      : `<ul class="pd-chips">${d.useCases.map((u) => `<li>${e(u)}</li>`).join('')}</ul>`}
                 </div>
                 <div class="card">
                     <span class="eyebrow">Plan Man services</span>
@@ -952,7 +956,7 @@ ${relink(headBlock(page))}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=3">
+    <link rel="stylesheet" href="../product.css?v=4">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
@@ -1159,7 +1163,7 @@ const catalogText = Object.keys(CATEGORIES).map((c) => {
   return `### ${CATEGORIES[c]}\n\n` + items.map((p) => {
     const d = PRODUCT_DETAILS[p.id];
     const specs = d.specs.map(([g, rows]) => `${g}:\n${rows.map(([k, v]) => `- ${k}: ${v}`).join('\n')}`).join('\n\n');
-    return `#### ${p.name} (${BRANDS[p.brand]})\n\nPage: ${abs(productUrl(p))}${d.model ? `\nModel: ${d.model}` : ''}\n\n${p.summary}\n\n${d.overview.join('\n\n')}\n\n${specs}${d.models ? `\n\nModels:\n${d.models.map(([m, t]) => `- ${m}: ${t}`).join('\n')}` : ''}\n\nUse cases: ${d.useCases.join(', ')}.\n\nSource: ${d.sources.map(([n, u]) => `${n} (${u})`).join('; ')}`;
+    return `#### ${p.name} (${BRANDS[p.brand]})\n\nPage: ${abs(productUrl(p))}${d.model ? `\nModel: ${d.model}` : ''}\n\n${p.summary}\n\n${d.overview.join('\n\n')}\n\n${specs}${d.models ? `\n\nModels:\n${d.models.map(([m, t]) => `- ${m}: ${t}`).join('\n')}` : ''}\n\nUse cases: ${USE_CASES[p.id] ? `\n${USE_CASES[p.id].map(([t, txt]) => `- ${t}: ${txt}`).join('\n')}` : `${d.useCases.join(', ')}.`}\n\nSource: ${d.sources.map(([n, u]) => `${n} (${u})`).join('; ')}`;
   }).join('\n\n');
 }).filter(Boolean).join('\n\n');
 

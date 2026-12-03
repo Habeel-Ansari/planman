@@ -42,7 +42,7 @@
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=14">
     <link rel="stylesheet" href="../apple.css?v=40">
-    <link rel="stylesheet" href="../product.css?v=3">
+    <link rel="stylesheet" href="../product.css?v=4">
     <link rel="stylesheet" href="../shop.css?v=2">
 </head>
 <body>
@@ -248,11 +248,11 @@
 
     <section class="section" id="use-cases">
         <div class="container">
-            <div class="pd-use reveal-stagger">
+            <div class="pd-use has-details reveal-stagger">
                 <div class="card">
                     <span class="eyebrow">Use cases</span>
                     <h2>What it's built for</h2>
-                    <ul class="pd-chips"><li>Compute/Metadata Node for AI Storage Cluster</li></ul>
+                    <ul class="pd-uses"><li><h3>Metadata node for AI storage</h3><p>A 64-core EPYC with 384GB serves metadata and file services for parallel file systems feeding GPU clusters.</p></li><li><h3>Compute node for AI pipelines</h3><p>Data preparation, ETL and feature engineering ahead of GPU training.</p></li><li><h3>Cloud and web infrastructure</h3><p>Efficient single-socket 1U node for scale-out web, API and application tiers.</p></li><li><h3>Software-defined storage controller</h3><p>NVMe bays and fast networking for Ceph, MinIO or similar platforms.</p></li></ul>
                 </div>
                 <div class="card">
                     <span class="eyebrow">Plan Man services</span>
@@ -348,6 +348,6 @@
             </div>
         </div>
     </footer>
-    <script src="../main.js?v=16"></script>
+    <script src="../main.js?v=17"></script>
 </body>
 </html>
