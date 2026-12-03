@@ -183,7 +183,7 @@ const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-
 const shopCss = (html, prefix = '') => html.replace(/\s*<link rel="stylesheet" href="(?:\.\.\/)?shop\.css[^"]*">/, '')
   .replace(/(<link rel="stylesheet" href="(?:\.\.\/)?apple\.css[^"]*">)/, `$1\n    <link rel="stylesheet" href="${prefix}shop.css?v=${SHOP_CSS_VERSION}">`);
 // Bump when shop.css (stock badges, quantity picker, order page) changes; every page links it with this version
-const SHOP_CSS_VERSION = 1;
+const SHOP_CSS_VERSION = 2;
 const cardClass = (p) => `product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}`;
 // In-stock products first, keeping the catalog's order otherwise
 const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
