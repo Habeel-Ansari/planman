@@ -297,3 +297,91 @@ if (heroVisual && !reduceMotion) {
 
 // ---------- Footer year ----------
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+// ---------- Order (in-stock and pre-order products) ----------
+// Products with a quantity picker ([data-order-id] holding an [data-order-add] button) are collected in an order kept
+// in this browser. order.html lists it and sends it to Plan Man as an enquiry; nothing is paid online.
+window.PMOrder = (function () {
+    const KEY = 'pm-order-v1';
+    const root = new URL('.', (document.currentScript && document.currentScript.src) || location.href);
+    const orderUrl = new URL('order.html', root).href;
+    const clamp = (n) => Math.max(1, Math.min(999, Math.round(Number(n)) || 1));
+    let memory = [];
+    function read() {
+        try { const list = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(list) ? list.filter((i) => i && i.id && i.name) : []; }
+        catch (e) { return memory; }
+    }
+    function write(list) {
+        memory = list;
+        try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) { /* storage unavailable: keep it for this page */ }
+        updateBadge();
+        document.dispatchEvent(new CustomEvent('pm-order-change', { detail: list }));
+    }
+    const count = () => read().reduce((n, i) => n + i.qty, 0);
+    function add(item, qty) {
+        const list = read();
+        const found = list.find((i) => i.id === item.id);
+        if (found) found.qty = clamp(found.qty + qty); else list.push({ id: item.id, name: item.name, stock: item.stock, url: item.url, qty: clamp(qty) });
+        write(list);
+    }
+    const setQty = (id, qty) => write(read().map((i) => (i.id === id ? { ...i, qty: clamp(qty) } : i)));
+    const remove = (id) => write(read().filter((i) => i.id !== id));
+    const clear = () => write([]);
+
+    // Order link in the top bar, with the number of units; shown once something is in the order
+    let link;
+    function updateBadge() {
+        const n = count();
+        const bar = document.querySelector('.navbar .theme-toggle');
+        if (!link && bar && (n || location.pathname.endsWith('/order.html'))) {
+            link = document.createElement('a');
+            link.className = 'nav-order';
+            link.href = orderUrl;
+            bar.parentNode.insertBefore(link, bar);
+        }
+        if (!link) return;
+        link.hidden = !n && !location.pathname.endsWith('/order.html');
+        link.innerHTML = `<i class="ph ph-shopping-cart-simple" aria-hidden="true"></i><span class="nav-order-label">Order</span>${n ? `<span class="nav-order-count">${n}</span>` : ''}`;
+        link.setAttribute('aria-label', n ? `Your order, ${n} unit${n === 1 ? '' : 's'}` : 'Your order');
+    }
+
+    // Short confirmation after adding, with a link to the order
+    let toast, toastTimer;
+    function notify(text) {
+        if (!toast) {
+            toast = document.createElement('div');
+            toast.className = 'order-toast';
+            toast.setAttribute('role', 'status');
+            document.body.appendChild(toast);
+        }
+        toast.innerHTML = `<i class="ph ph-check-circle" aria-hidden="true"></i><span>${text}</span><a class="btn btn-primary btn-sm" href="${orderUrl}">View order</a>`;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 6000);
+    }
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    // Quantity pickers and Add to order buttons, wherever they are (also on cards drawn later by the catalog)
+    document.addEventListener('click', (e) => {
+        const step = e.target.closest('[data-qty-step]');
+        if (step) {
+            const input = step.closest('.qty').querySelector('.qty-input');
+            input.value = clamp(Number(input.value) + Number(step.dataset.qtyStep));
+            return;
+        }
+        const btn = e.target.closest('[data-order-add]');
+        if (!btn) return;
+        const box = btn.closest('[data-order-id]');
+        const input = box.querySelector('.qty-input');
+        const qty = clamp(input ? input.value : 1);
+        add({ id: box.dataset.orderId, name: box.dataset.orderName, stock: box.dataset.orderStock, url: box.dataset.orderUrl }, qty);
+        if (input) input.value = 1;
+        notify(`Added ${qty} × ${esc(box.dataset.orderName)} to your order.`);
+    });
+    document.addEventListener('change', (e) => {
+        if (e.target.classList && e.target.classList.contains('qty-input')) e.target.value = clamp(e.target.value);
+    });
+    window.addEventListener('storage', (e) => { if (e.key === KEY) { updateBadge(); document.dispatchEvent(new CustomEvent('pm-order-change', { detail: read() })); } });
+    updateBadge();
+    return { read, add, setQty, remove, clear, count, orderUrl };
+})();

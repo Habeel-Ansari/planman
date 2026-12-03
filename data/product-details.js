@@ -2904,6 +2904,87 @@ window.PRODUCT_DETAILS = {
         useCases: ["Self-Checkout Kiosk - Retail"]
     },
 
+    "smc-gold-ssg-542b-de1cr90-01-g2": {
+        model: "SSG-542B-DE1CR90-01-G2",
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        overview: [
+            "The Supermicro SSG-542B-DE1CR90-01-G2 is a pre-configured Gold Series 4U 2-Node Top-Loading, recommended for high-capacity storage. It ships with 1× Intel Xeon 6736P, 512GB DDR5-6400 and 1.08PB raw storage, 1.92TB flash storage, with 2-port 200GbE networking already installed.",
+            "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."
+        ],
+        highlights: [
+            ["ph-cpu", "Processor", "1× Intel Xeon 6736P"],
+            ["ph-memory", "Memory", "512GB DDR5-6400"],
+            ["ph-hard-drives", "Storage", "1.08PB raw storage, 1.92TB flash storage"],
+            ["ph-plugs-connected", "Networking", "2-port 200GbE"],
+            ["ph-cube", "Form factor", "4U Top-Loading, 2 nodes"],
+            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested."]
+        ],
+        specs: [
+            ["Gold Series configuration (as shipped)", [
+                ["Processor", "1× Intel Xeon 6736P"],
+                ["Memory", "512GB DDR5-6400"],
+                ["Storage", "1.08PB raw storage, 1.92TB flash storage"],
+                ["Networking", "2-port 200GbE"],
+                ["Form factor", "4U Top-Loading, 2 nodes"]
+            ]]
+        ],
+        specNote: "Configuration as listed in Supermicro's Gold Series stock list. Ask us for the full datasheet.",
+        useCases: ["Scale-out object storage","Backup and archive repositories","Video surveillance and media archives","Data lakes for AI and analytics"]
+    },
+    "smc-gold-sys-e300-14ar-01-g2": {
+        model: "SYS-E300-14AR-01-G2",
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        overview: [
+            "The Supermicro SYS-E300-14AR-01-G2 is a pre-configured Gold Series Compact Edge System, recommended for branch office and edge appliance. It ships with 1× Intel Core Ultra 5 245, 32GB DDR5-5600 and 1× 960GB M.2 NVMe SSD, with 2× 10GbE and 2× 2.5GbE networking already installed.",
+            "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."
+        ],
+        highlights: [
+            ["ph-cpu", "Processor", "1× Intel Core Ultra 5 245"],
+            ["ph-memory", "Memory", "32GB DDR5-5600"],
+            ["ph-hard-drives", "Storage", "1× 960GB M.2 NVMe SSD"],
+            ["ph-plugs-connected", "Networking", "2× 10GbE and 2× 2.5GbE"],
+            ["ph-cube", "Form factor", "Compact embedded system"],
+            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested."]
+        ],
+        specs: [
+            ["Gold Series configuration (as shipped)", [
+                ["Processor", "1× Intel Core Ultra 5 245"],
+                ["Memory", "32GB DDR5-5600"],
+                ["Storage", "1× 960GB M.2 NVMe SSD"],
+                ["Networking", "2× 10GbE and 2× 2.5GbE"],
+                ["Form factor", "Compact embedded system"]
+            ]]
+        ],
+        specNote: "Configuration as listed in Supermicro's Gold Series stock list. Ask us for the full datasheet.",
+        useCases: ["Branch office and retail store servers","Network and security appliances","Edge AI inference with the integrated NPU","Digital signage and kiosks"]
+    },
+    "smc-gold-ars-e103-jonx-h2-01-g2": {
+        model: "ARS-E103-JONX-H2-01-G2",
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        overview: [
+            "The Supermicro ARS-E103-JONX-H2-01-G2 is a pre-configured Gold Series Fanless Edge AI System, recommended for edge ai and computer vision. It ships with NVIDIA Jetson Orin NX, 16GB onboard memory and 256GB M.2 NVMe SSD, with 1× 10GbE and 4× 1GbE networking already installed.",
+            "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."
+        ],
+        highlights: [
+            ["ph-cpu", "Processor", "NVIDIA Jetson Orin NX"],
+            ["ph-memory", "Memory", "16GB onboard memory"],
+            ["ph-hard-drives", "Storage", "256GB M.2 NVMe SSD"],
+            ["ph-plugs-connected", "Networking", "1× 10GbE and 4× 1GbE"],
+            ["ph-cube", "Form factor", "Fanless embedded system"],
+            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested."]
+        ],
+        specs: [
+            ["Gold Series configuration (as shipped)", [
+                ["Processor", "NVIDIA Jetson Orin NX"],
+                ["Memory", "16GB onboard memory"],
+                ["Storage", "256GB M.2 NVMe SSD"],
+                ["Networking", "1× 10GbE and 4× 1GbE"],
+                ["Form factor", "Fanless embedded system"]
+            ]]
+        ],
+        specNote: "Configuration as listed in Supermicro's Gold Series stock list. Ask us for the full datasheet.",
+        useCases: ["Computer vision and video analytics","Smart retail and smart city sensors","Industrial inspection on the factory floor","Robotics and autonomous machines"]
+    },
     "smc-gold-as-1015a-mt-01-g2": {
         model: "AS -1015A-MT-01-G2",
         sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"], ["AS -1015A-MT-01-G2 datasheet", "https://www.supermicro.com/en/products/system/datasheet/as%20-1015a-mt-01-g2"]],

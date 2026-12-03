@@ -66,6 +66,8 @@ const PAGES = [
 ];
 
 const FAQ = [
+  ['Which Supermicro servers does Plan Man have in stock in Dubai?',
+   'Plan Man has Supermicro Gold Series systems in stock that ship in about 2 weeks: 1U and 2U Hyper rack servers, CloudDC and MicroCloud servers, RTX PRO 6000 GPU servers, storage servers, compact edge systems and desktops. See the current list and order online at https://planman.ae/products/supermicro-gold-series.html. Models not in stock can be pre-ordered.'],
   ['What does Plan Man do?',
    'Plan Man is a Dubai-based enterprise IT solutions provider and hardware supplier. We handle IT projects end to end: requirement analysis, solution design, hardware supply, deployment and after-sales support, for hospitality groups, universities, manufacturers and enterprises across the UAE.'],
   ['Which hardware brands does Plan Man supply?',
@@ -163,7 +165,28 @@ const seriesLink = (p, esc) => {
   const sub = ((col.groups || []).find((g) => g.key === gk) || { subs: [] }).subs.find(([k]) => k === sk);
   return `<a class="pd-series" href="${landingUrl('collection', p.series).replace('/products/', '')}${gk ? '#' + gk : ''}">${esc(col.name)}${sub ? ' · ' + esc(sub[1]) : ''}</a>`;
 };
-const badgeHtml = (p, esc) => p.preorder ? '<span class="badge-new badge-preorder">Pre-booking</span>' : p.isNew ? '<span class="badge-new">New</span>' : '';
+// Stock: 'ready' (in stock, ships in about 2 weeks) or 'order' (pre-order). Products with a stock value are added to an
+// order with a quantity (order.html) instead of a one-line quote request.
+const STOCK = sandbox.window.STOCK_STATUS || {};
+const stockOf = (p) => (p.stock && STOCK[p.stock] ? p.stock : '');
+const badgeHtml = (p, esc) => p.preorder ? '<span class="badge-new badge-preorder">Pre-booking</span>'
+  : stockOf(p) ? `<span class="badge-new badge-${p.stock}">${esc(STOCK[p.stock].badge)}</span>`
+  : p.isNew ? '<span class="badge-new">New</span>' : '';
+const stockNote = (p, esc) => stockOf(p)
+  ? `<p class="stock-note stock-${p.stock}"><i class="ph ${p.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc(STOCK[p.stock].note)}</p>` : '';
+const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-add-lg' : ''}" data-order-id="${p.id}" data-order-name="${esc(p.name)}" data-order-stock="${p.stock}" data-order-url="/products/${p.id}.html">`
+  + `<div class="qty" role="group" aria-label="Quantity"><button type="button" class="qty-btn" data-qty-step="-1" aria-label="One fewer">&minus;</button>`
+  + `<input class="qty-input" type="number" value="1" min="1" max="999" inputmode="numeric" aria-label="Quantity of ${esc(p.name)}">`
+  + `<button type="button" class="qty-btn" data-qty-step="1" aria-label="One more">+</button></div>`
+  + `<button type="button" class="btn btn-primary${big ? '' : ' btn-sm'}" data-order-add><i class="ph ph-shopping-cart-simple" aria-hidden="true"></i> ${p.stock === 'ready' ? 'Add to order' : 'Pre-order'}</button></div>`;
+// Adds (or refreshes) the shop.css link right after apple.css on a hand-written page
+const shopCss = (html, prefix = '') => html.replace(/\s*<link rel="stylesheet" href="(?:\.\.\/)?shop\.css[^"]*">/, '')
+  .replace(/(<link rel="stylesheet" href="(?:\.\.\/)?apple\.css[^"]*">)/, `$1\n    <link rel="stylesheet" href="${prefix}shop.css?v=${SHOP_CSS_VERSION}">`);
+// Bump when shop.css (stock badges, quantity picker, order page) changes; every page links it with this version
+const SHOP_CSS_VERSION = 1;
+const cardClass = (p) => `product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}`;
+// In-stock products first, keeping the catalog's order otherwise
+const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
 const productUrl = (p) => `/products/${p.id}.html`;
 // Indexable landing pages for each brand, category and collection (products/<slug>.html). The catalog's
 // ?cat= / ?brand= filter views all canonicalise to products.html, so these are what rank for
@@ -220,7 +243,7 @@ const LANDING_EXTRA = {
   }
 };
 const COLLECTION_SLUG = { gold: 'supermicro-gold-series' };
-const COLLECTION_TITLES = { gold: 'Supermicro Gold Series Servers in Dubai, UAE | Plan Man' };
+const COLLECTION_TITLES = { gold: 'Supermicro Gold Series In Stock in Dubai, UAE | Plan Man' };
 const catSlug = (c) => CAT_SLUG[c] || c;
 const landingUrl = (kind, key) => `/products/${kind === 'cat' ? catSlug(key) : kind === 'collection' ? COLLECTION_SLUG[key] || key : key}.html`;
 const fitText = (max, options) => options.find((o) => o.length <= max);
@@ -265,15 +288,29 @@ const LANDINGS = (() => {
     });
   }
   for (const [k, col] of Object.entries(COLLECTIONS)) {
-    const items = PRODUCTS.filter((p) => p.series === k);
+    const items = readyFirst(PRODUCTS.filter((p) => p.series === k));
     if (!items.length) continue;
     const groups = (col.groups || []).map((g) => ({ id: g.key, name: g.name, sub: g.subs.map(([, n]) => n).join(' · '), items: items.filter((p) => (p.seriesGroup || '').split('/')[0] === g.key) })).filter((g) => g.items.length);
+    const ready = items.filter((p) => stockOf(p) === 'ready');
+    const stocked = items.some((p) => stockOf(p));
+    // A collection with stock (the Gold Series) leads with what can ship now, which is what buyers search for
+    const extra = stocked ? {
+      h1: `${col.name}: In Stock in Dubai`,
+      description: describe(`${ready.length} ${col.name} models in stock in Dubai, shipping in about 2 weeks. Choose quantities and order online; the rest are available to pre-order.`),
+      intro: `${ready.length} of the ${items.length} ${col.name} systems are in stock and ship in about 2 weeks, marked Ready to ship below. The others are made to order and can be pre-ordered. Every model is a fixed, tested configuration across ${listText(groups.map((g) => lc(g.name)))}. Add the quantities you need to your order and send it to us: we confirm price, delivery and payment by email, then supply, install and support the systems in Dubai and across the UAE.`,
+      faq: [
+        [`Which ${col.name} servers are in stock in Dubai?`, `In stock now and shipping in about 2 weeks: ${listText(ready.map((p) => (PRODUCT_DETAILS[p.id] || {}).model || p.name))}. Stock changes weekly; we confirm availability with your order.`],
+        ['How long does delivery take?', 'In-stock models ship in about 2 weeks from order confirmation, delivered across the UAE. Pre-order models are made to order, and we confirm the lead time when you order.'],
+        ['How do I order?', 'Choose a quantity and select Add to order on any in-stock model, then open your order and send it. It reaches our sales team as an enquiry, and we reply by email with pricing, delivery and payment details, usually within one business day. Nothing is charged online.'],
+        [`Can Plan Man change a ${col.name} configuration?`, 'Gold Series systems ship as fixed, tested configurations, which is what keeps lead times short. If you need more memory, other drives or a different network card, tell us in your order and we will quote the closest Gold model or a custom build.']
+      ]
+    } : {};
     out.push({
       kind: 'collection', key: k, url: landingUrl('collection', k), name: col.name, h1: `${col.name} in Dubai, UAE`,
       title: COLLECTION_TITLES[k] || `${col.name} in Dubai, UAE | Plan Man`, lead: col.lead || '', logo: col.logo,
       description: describe(col.lead || `${col.name} supplied in the UAE.`), items, catalog: `products.html?cat=${k}`,
       intro: `The ${col.name} is a range of ${items.length} pre-configured systems across ${listText(groups.map((g) => lc(g.name)))}. Because every model is a fixed, tested configuration, lead times are short. Plan Man supplies them in Dubai and across the UAE and handles installation and after-sales support.`,
-      groups
+      groups, ...extra
     });
   }
   return out;
@@ -397,7 +434,8 @@ function catalogHtml() {
   const e = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   return PRODUCTS.map((p) => {
     const top = p.specs.slice(0, 3).map(([k, v]) => `<li><strong>${e(k)}:</strong> ${e(v)}</li>`).join('');
-    return `<article class="product-card" data-brand="${p.brand}">${cardVisual(p, e)}<div class="product-body"><div class="product-cat">${e(CATEGORIES[p.cat])}</div><h3><a href="products/${p.id}.html">${e(p.name)}</a></h3><p>${e(p.summary)}</p><ul class="spec-list">${top}</ul><div class="product-actions"><a class="btn btn-primary btn-sm" href="contact.html?product=${encodeURIComponent(p.name)}${p.preorder ? '&amp;type=prebook' : ''}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a></div></div></article>`;
+    const actions = stockOf(p) ? orderAdd(p, e) : `<a class="btn btn-primary btn-sm" href="contact.html?product=${encodeURIComponent(p.name)}${p.preorder ? '&amp;type=prebook' : ''}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`;
+    return `<article class="${cardClass(p)}" data-brand="${p.brand}">${cardVisual(p, e)}<div class="product-body"><div class="product-cat">${e(CATEGORIES[p.cat])}</div><h3><a href="products/${p.id}.html">${e(p.name)}</a></h3>${stockNote(p, e)}<p>${e(p.summary)}</p><ul class="spec-list">${top}</ul><div class="product-actions">${actions}</div></div></article>`;
   }).join('\n');
 }
 
@@ -446,6 +484,37 @@ function prebookHtml() {
                     <a class="btn btn-primary" href="contact.html?type=prebook">Pre-book Now <i class="ph ph-arrow-right"></i></a>
                 </div>
                 <div class="prebook-grid">${pre.map((p) => promoCard(p, 'Book now', twoSpecs)).join('')}
+                </div>
+            </div>
+        </div>
+    </section>`;
+}
+// Ready to ship: the in-stock Supermicro systems (stock: 'ready'), right under the brands strip.
+const READY_PROMO = 8;
+function readyHtml() {
+  const ready = PRODUCTS.filter((p) => stockOf(p) === 'ready');
+  if (!ready.length) return '';
+  // one of each kind first (compute, AI, storage, edge, desktop), so the banner shows the range rather than eight 1U servers
+  const picks = [];
+  const shown = ready.filter((p) => p.img);
+  for (const p of shown) if (picks.length < READY_PROMO && !picks.some((q) => q.cat === p.cat)) picks.push(p);
+  for (const p of shown) if (picks.length < READY_PROMO && !picks.includes(p)) picks.push(p);
+  const collection = landingUrl('collection', 'gold').slice(1);
+  return `    <section class="ready-ship" id="ready-to-ship" aria-labelledby="ready-title">
+        <div class="container">
+            <div class="ready-panel">
+                <div class="ready-head">
+                    <div>
+                        <span class="ready-pill"><i class="ph ph-truck" aria-hidden="true"></i>In stock · ships in about 2 weeks</span>
+                        <h2 class="h2" id="ready-title"><img class="ready-logo" src="assets/brands/supermicro.svg" alt="Supermicro" width="232" height="123"> Servers, Ready to Ship</h2>
+                        <p class="lead">${ready.length} Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.</p>
+                    </div>
+                    <div class="ready-actions">
+                        <a class="btn btn-primary" href="${collection}">See all ${ready.length} in stock <i class="ph ph-arrow-right"></i></a>
+                        <a class="btn btn-ghost" href="order.html">Your order</a>
+                    </div>
+                </div>
+                <div class="ready-grid">${picks.map((p) => promoCard(p, 'Order now', twoSpecs, 'ready-card')).join('')}
                 </div>
             </div>
         </div>
@@ -500,6 +569,7 @@ for (const page of PAGES) {
 
   html = footerLinks(html);
   if (page.file !== 'products.html') html = contentLinks(html);
+  html = shopCss(html);
 
   // dead social links
   html = html.replace(/\s*<div class="socials">[\s\S]*?<\/div>/, '');
@@ -529,6 +599,7 @@ for (const page of PAGES) {
   }
   if (page.file === 'index.html') {
     html = block(html, 'FAQ', faqHtml(), (h, w) => h.replace(/(\s*<!-- CTA -->)/, `\n${w}\n$1`));
+    html = block(html, 'READY', readyHtml(), (h, w) => h.replace(/(\n<!-- PREBOOK:START)/, `\n${w}\n$1`));
     html = block(html, 'PREBOOK', prebookHtml(), (h, w) => h.replace(/(\n\s*<!-- Industries -->)/, `\n\n${w}\n$1`));
     html = block(html, 'ASUSTOR', asustorHtml(), (h, w) => h.replace(/(\n\s*<!-- Lifecycle -->)/, `\n\n${w}\n$1`));
   }
@@ -554,7 +625,8 @@ for (const page of PAGES) {
 
   const relatedCard = (p) => {
     const top = p.specs.slice(0, 3).map(([k, v]) => `<li><strong>${e(k)}:</strong> ${e(v)}</li>`).join('');
-    return `<article class="product-card" data-brand="${p.brand}">${cardVisual(p, e, '../')}<div class="product-body"><div class="product-cat">${e(CATEGORIES[p.cat])}</div><h3><a href="${p.id}.html">${e(p.name)}</a></h3><p>${e(p.summary)}</p><ul class="spec-list">${top}</ul><div class="product-actions"><a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a></div></div></article>`;
+    const actions = stockOf(p) ? orderAdd(p, e) : `<a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`;
+    return `<article class="${cardClass(p)}" data-brand="${p.brand}">${cardVisual(p, e, '../')}<div class="product-body"><div class="product-cat">${e(CATEGORIES[p.cat])}</div><h3><a href="${p.id}.html">${e(p.name)}</a></h3>${stockNote(p, e)}<p>${e(p.summary)}</p><ul class="spec-list">${top}</ul><div class="product-actions">${actions}</div></div></article>`;
   };
 
   fs.mkdirSync(path.join(ROOT, 'products'), { recursive: true });
@@ -572,14 +644,18 @@ for (const page of PAGES) {
       : p.name.endsWith(')') ? p.name.replace(/\)$/, `, ${d.model})`) : `${p.name} (${d.model})`;
     const fit = (max, options) => options.find((o) => o.length <= max);
     const nasName = p.cat === 'nas' && !/NAS|Xpanstor|Expansion|HBA/.test(p.name) ? `${named} NAS` : null;
+    const ready = stockOf(p) === 'ready';
     const title = fit(60, [
-      ...(nasName ? [`${nasName} in Dubai, UAE | Plan Man`, `${nasName} | Plan Man UAE`] : []),
+      ...(ready ? [`${named} In Stock in Dubai | Plan Man`, `${named} In Stock, UAE | Plan Man`, `${named} In Stock | Plan Man UAE`, `${named} In Stock | Plan Man`, `${p.name} In Stock in Dubai | Plan Man`, `${p.name} In Stock | Plan Man`, `${p.name} In Stock`] : []),
+      ...(nasName ?[`${nasName} in Dubai, UAE | Plan Man`, `${nasName} | Plan Man UAE`] : []),
       `${named} in Dubai, UAE | Plan Man`, `${named} | Plan Man UAE`, `${p.name} in Dubai, UAE | Plan Man`,
       `${p.name} | Plan Man UAE`, `${p.name} | Plan Man`
     ]) || p.name;
     const summary = p.summary.replace(/\s*[—–]\s*/g, ', ').replace(/\.$/, '');
     const description = fit(160, [
       ...(p.preorder ? [`${summary}. Pre-booking now open in Dubai and the UAE at Plan Man.`, `${summary}. Pre-book now at Plan Man UAE.`] : []),
+      ...(ready ? [`${summary}. In stock in Dubai, ships in about 2 weeks. Order online from Plan Man UAE.`, `${summary}. In stock, ships in about 2 weeks. Order from Plan Man UAE.`, `${summary}. In stock at Plan Man UAE.`] : []),
+      ...(stockOf(p) === 'order' ? [`${summary}. Pre-order online from Plan Man in Dubai, UAE.`] : []),
       `${summary}. Supplied, deployed and supported in Dubai and the UAE by Plan Man.`,
       `${summary}. Supplied and supported in the UAE by Plan Man.`,
       `${summary}. Available in the UAE from Plan Man.`,
@@ -609,7 +685,12 @@ for (const page of PAGES) {
     const head = relink(headBlock(page));
 
     const keySpecs = p.specs.slice(0, 4).map(([k, v]) => `<li><span>${e(k)}</span><strong>${e(v)}</strong></li>`).join('');
-    const highlights = d.highlights.map(([icon, h, t]) => `
+    // A stocked product's "ready to ship" highlight states its actual stock, not the vendor's general promise
+    const stockHighlight = ([icon, h, t]) => stockOf(p) && icon === 'ph-truck'
+      ? [ready ? 'ph-truck' : 'ph-clock-countdown', STOCK[p.stock].badge, ready ? 'In stock with our supplier. Order now and it ships in about 2 weeks.' : 'Made to order. Pre-order now and we confirm the lead time with your order.']
+      : [icon, h, t];
+    const overview = stockOf(p) ? d.overview.map((t) => t.replace(/, and in most cases the system leaves Supermicro's warehouse within a few days, ready to rack and power on\./, ', so the system arrives ready to rack and power on.')) : d.overview;
+    const highlights = d.highlights.map(stockHighlight).map(([icon, h, t]) => `
                 <div class="card"><i class="ph ${icon} card-icon" aria-hidden="true"></i><h3>${e(h)}</h3><p>${e(t)}</p></div>`).join('');
     const specGroups = d.specs.map(([g, rows]) => `
                 <div class="pd-spec-group">
@@ -638,6 +719,7 @@ ${head}
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
     <link rel="stylesheet" href="../product.css?v=3">
+    <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
     <!-- Generated by tools/seo-build.js from data/products.js and data/product-details.js. Edit those, not this file. -->
@@ -657,11 +739,15 @@ ${head}
 ${d.model ? `                <p class="pd-model">Model <strong>${e(d.model)}</strong></p>\n` : ''}                <p class="lead">${e(p.summary)}</p>
                 <ul class="pd-keyspecs" aria-label="Key specifications">${keySpecs}</ul>
 ${p.preorder ? `                <p class="pd-preorder"><i class="ph ph-clock-countdown" aria-hidden="true"></i><span><strong>Pre-booking open.</strong> Launching soon. Book now to get priority allocation from the first shipments to the UAE.</span></p>
-` : ''}
-                <div class="pd-actions">
+` : ''}${stockOf(p) ? `                <div class="pd-order" id="order">
+                    ${stockNote(p, e)}
+                    ${orderAdd(p, e, true)}
+                    <p class="pd-order-help">Add the quantity you need, then send your order as an enquiry. We confirm price, delivery and payment by email, usually within one business day. <a href="${quote(p, '&type=design')}">Need a different configuration?</a></p>
+                </div>
+` : `                <div class="pd-actions">
                     <a class="btn btn-primary" href="${quote(p)}">${cta(p)} <i class="ph ph-arrow-right"></i></a>
                     <a class="btn btn-ghost" href="${quote(p, '&type=design')}">Talk to a Solutions Architect</a>
-                </div>
+                </div>`}
             </div>
             <div class="pd-art${p.img ? ' has-photo' : ''}">
                 ${p.img
@@ -687,7 +773,7 @@ ${d.banner ? `    <section class="pd-banner">
                 <li><a href="#use-cases">Use cases</a></li>
                 <li><a href="#related">Related</a></li>
             </ul>
-            <a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>
+            ${stockOf(p) ? `<a class="btn btn-primary btn-sm" href="#order">${ready ? 'Order now' : 'Pre-order'}</a>` : `<a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`}
         </div>
     </nav>
 
@@ -699,7 +785,7 @@ ${d.banner ? `    <section class="pd-banner">
                     <h2 class="h2">About the ${e(p.name.replace(new RegExp(`^${brand}\\s+`), ''))}</h2>
                 </div>
                 <div class="pd-prose">
-${d.overview.map((t) => `                    <p>${e(t)}</p>`).join('\n')}
+${overview.map((t) => `                    <p>${e(t)}</p>`).join('\n')}
                 </div>
             </div>
             <div class="grid-3 pd-highlights reveal-stagger">${highlights}
@@ -765,10 +851,10 @@ ${d.specNote ? `            <p class="pd-note">${e(d.specNote)}</p>\n` : ''}    
     <section class="cta-band">
         <div class="container">
             <div>
-                <h2 class="h2">${p.preorder ? 'Pre-book Yours' : 'Get a Quote'}</h2>
-                <p class="lead">${p.preorder ? `Pre-booking for the ${e(p.name)} is open. Reserve yours now and we will allocate units from the first shipments to the UAE in booking order, then confirm the configuration, pricing and delivery date.` : `Tell us your workload and timeline for the ${e(p.name)}. We reply within one business day with a configuration, pricing and lead time.`}</p>
+                <h2 class="h2">${stockOf(p) ? (ready ? 'In Stock, Ready to Order' : 'Pre-order Yours') : p.preorder ? 'Pre-book Yours' : 'Get a Quote'}</h2>
+                <p class="lead">${stockOf(p) ? (ready ? `The ${e(p.name)} is in stock and ships in about 2 weeks. Add it to your order with the quantity you need and send it to us; we confirm price, delivery and payment by email.` : `Pre-order the ${e(p.name)} with the quantity you need. We confirm the lead time, price and delivery by email.`) : p.preorder ? `Pre-booking for the ${e(p.name)} is open. Reserve yours now and we will allocate units from the first shipments to the UAE in booking order, then confirm the configuration, pricing and delivery date.` : `Tell us your workload and timeline for the ${e(p.name)}. We reply within one business day with a configuration, pricing and lead time.`}</p>
             </div>
-            <a href="${quote(p)}" class="btn btn-primary">${cta(p)} <i class="ph ph-arrow-right"></i></a>
+            ${stockOf(p) ? `<a href="#order" class="btn btn-primary">${ready ? 'Order now' : 'Pre-order now'} <i class="ph ph-arrow-up"></i></a>` : `<a href="${quote(p)}" class="btn btn-primary">${cta(p)} <i class="ph ph-arrow-right"></i></a>`}
         </div>
     </section>
     </main>
@@ -867,6 +953,7 @@ ${relink(headBlock(page))}
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
     <link rel="stylesheet" href="../product.css?v=3">
+    <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
     <!-- Generated by tools/seo-build.js from data/products.js. Edit that, not this file. -->
@@ -957,6 +1044,16 @@ ${faqSection}
   html = block(html, 'SEO', headBlock(page).replace(/<link rel="canonical"[^>]*>\n\s*/, '').replace(/index, follow/, 'noindex, follow'), (h, w) => h.replace(/(<meta name="viewport"[^>]*>)/, `$1\n    ${w}`));
   write('404.html', html);
   console.log('updated 404.html');
+}
+
+/* ------------------------------------------------------------------ order page head (not indexed: it holds the visitor's own order) */
+{
+  let html = shopCss(footerLinks(read('order.html').replace(/\r\n/g, '\n').replace(/href="index\.html"/g, 'href="/"')));
+  const page = { file: 'order.html', url: '/order.html', name: 'Your order', type: 'WebPage', title: 'Your Order | Plan Man', description: 'Review the products and quantities in your order and send it to Plan Man. We confirm price, delivery and payment by email.' };
+  html = html.replace(/\s*<title>[\s\S]*?<\/title>/, '').replace(/\s*<meta name="description"[^>]*>/, '');
+  html = block(html, 'SEO', headBlock(page).replace(/<link rel="canonical"[^>]*>\n\s*/, '').replace(/index, follow/, 'noindex, follow'), (h, w) => h.replace(/(<meta name="viewport"[^>]*>)/, `$1\n    ${w}`));
+  write('order.html', html);
+  console.log('updated order.html');
 }
 
 /* ------------------------------------------------------------------ sitemap / robots / manifest */

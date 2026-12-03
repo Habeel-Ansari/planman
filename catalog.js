@@ -73,7 +73,7 @@
         if (ignore !== 'brand' && state.brand !== 'all' && p.brand !== state.brand) return false;
         if (ignore !== 'cat' && !inCat(p, state.cat)) return false;
         if (state.q) {
-            const hay = (p.name + ' ' + p.summary + ' ' + p.specs.map((s) => s.join(' ')).join(' ') + ' ' + brands[p.brand] + ' ' + cats[p.cat] + (cols[p.series] ? ' ' + cols[p.series].name + ' ' + cols[p.series].badge : '')).toLowerCase();
+            const hay = (p.name + ' ' + p.summary + ' ' + p.specs.map((s) => s.join(' ')).join(' ') + ' ' + brands[p.brand] + ' ' + cats[p.cat] + (cols[p.series] ? ' ' + cols[p.series].name : '') + (stockOf(p) ? ' ' + stock[p.stock].badge + ' ' + stock[p.stock].note : '')).toLowerCase();
             if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
         }
         return true;
@@ -96,22 +96,39 @@
             : item(c, cats[c])).join('');
     }
 
+    // Stock ('ready' = in stock, ships in about 2 weeks; 'order' = pre-order): a badge, a line under the name and a
+    // quantity picker with Add to order (main.js collects the order) instead of a quote link. Same markup as tools/seo-build.js.
+    const stock = window.STOCK_STATUS || {};
+    const stockOf = (p) => (p.stock && stock[p.stock] ? p.stock : '');
+    const badge = (p) => p.preorder ? '<span class="badge-new badge-preorder">Pre-booking</span>'
+        : stockOf(p) ? `<span class="badge-new badge-${p.stock}">${esc(stock[p.stock].badge)}</span>`
+        : p.isNew ? '<span class="badge-new">New</span>' : '';
+    const stockNote = (p) => stockOf(p)
+        ? `<p class="stock-note stock-${p.stock}"><i class="ph ${p.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc(stock[p.stock].note)}</p>` : '';
+    const orderAdd = (p) => `<div class="order-add" data-order-id="${p.id}" data-order-name="${esc(p.name)}" data-order-stock="${p.stock}" data-order-url="/products/${p.id}.html">`
+        + `<div class="qty" role="group" aria-label="Quantity"><button type="button" class="qty-btn" data-qty-step="-1" aria-label="One fewer">&minus;</button>`
+        + `<input class="qty-input" type="number" value="1" min="1" max="999" inputmode="numeric" aria-label="Quantity of ${esc(p.name)}">`
+        + `<button type="button" class="qty-btn" data-qty-step="1" aria-label="One more">+</button></div>`
+        + `<button type="button" class="btn btn-primary btn-sm" data-order-add><i class="ph ph-shopping-cart-simple" aria-hidden="true"></i> ${p.stock === 'ready' ? 'Add to order' : 'Pre-order'}</button></div>`;
+    const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
+
     function card(p, i) {
         const top = p.specs.slice(0, 3).map(([k, v]) => `<li><strong>${esc(k)}:</strong> ${esc(v)}</li>`).join('');
         return `
-        <article class="product-card" data-brand="${p.brand}" style="--i:${Math.min(i, 12)}">
+        <article class="product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}" data-brand="${p.brand}" style="--i:${Math.min(i, 12)}">
             <div class="product-visual${p.img ? ' has-photo' : ''}">
                 <span class="tag tag-${p.brand}">${esc(brands[p.brand])}</span>
-                ${p.preorder ? '<span class="badge-new badge-preorder">Pre-booking</span>' : p.isNew ? '<span class="badge-new">New</span>' : ''}
+                ${badge(p)}
                 <img src="${art(p)}"${p.img ? srcset(p) : ''} alt="${p.img ? esc(p.imgAlt || p.name) : ''}" loading="lazy"${p.imgSize ? ` width="${p.imgSize[0]}" height="${p.imgSize[1]}"` : ' width="400" height="300"'}>
             </div>
             <div class="product-body">
                 <div class="product-cat">${esc(cats[p.cat])}</div>
                 <h3><a href="${page(p)}">${esc(p.name)}</a></h3>
+                ${stockNote(p)}
                 <p>${esc(p.summary)}</p>
                 <ul class="spec-list">${top}</ul>
                 <div class="product-actions">
-                    <a class="btn btn-primary btn-sm" href="contact.html?product=${encodeURIComponent(p.name)}${p.preorder ? '&amp;type=prebook' : ''}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>
+                    ${stockOf(p) ? orderAdd(p) : `<a class="btn btn-primary btn-sm" href="contact.html?product=${encodeURIComponent(p.name)}${p.preorder ? '&amp;type=prebook' : ''}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`}
                 </div>
             </div>
         </article>`;
@@ -147,8 +164,9 @@
     // active the first render keeps those cards instead of drawing the same 80+ cards a second time.
     let firstRender = true;
     function render() {
-        const list = products.filter((p) => matches(p));
         const groups = (cols[state.cat] || {}).groups;
+        // within a collection with stock (Gold Series), in-stock systems come first
+        const list = groups ? readyFirst(products.filter((p) => matches(p))) : products.filter((p) => matches(p));
         const keepStatic = firstRender && state.brand === 'all' && state.cat === 'all' && !state.q && grid.querySelector('.product-card');
         firstRender = false;
         grid.classList.toggle('is-grouped', !!(groups && list.length));
