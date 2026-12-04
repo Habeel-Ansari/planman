@@ -185,7 +185,7 @@ const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-
 const shopCss = (html, prefix = '') => html.replace(/\s*<link rel="stylesheet" href="(?:\.\.\/)?shop\.css[^"]*">/, '')
   .replace(/(<link rel="stylesheet" href="(?:\.\.\/)?apple\.css[^"]*">)/, `$1\n    <link rel="stylesheet" href="${prefix}shop.css?v=${SHOP_CSS_VERSION}">`);
 // Bump when shop.css (stock badges, quantity picker, order page) changes; every page links it with this version
-const SHOP_CSS_VERSION = 2;
+const SHOP_CSS_VERSION = 3;
 const cardClass = (p) => `product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}`;
 // In-stock products first, keeping the catalog's order otherwise
 const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
@@ -505,10 +505,11 @@ function readyHtml() {
   return `    <section class="ready-ship" id="ready-to-ship" aria-labelledby="ready-title">
         <div class="container">
             <div class="ready-panel">
+                <a class="ready-banner" href="${collection}"><img src="assets/banners/supermicro-ready-to-ship.webp" srcset="assets/banners/supermicro-ready-to-ship-960.webp 960w, assets/banners/supermicro-ready-to-ship.webp 1920w" sizes="(max-width: 1320px) 94vw, 1240px" alt="Plan Man and Supermicro: ready-to-ship servers for your complete project needs, with special pricing. Wide range of platforms, shorter lead times, project-ready configurations. Check availability." width="1920" height="819" loading="lazy" decoding="async"></a>
                 <div class="ready-head">
                     <div>
                         <span class="ready-pill"><i class="ph ph-truck" aria-hidden="true"></i>In stock · ships in about 2 weeks</span>
-                        <h2 class="h2" id="ready-title"><img class="ready-logo" src="assets/brands/supermicro.svg" alt="Supermicro" width="232" height="123"> Servers, Ready to Ship</h2>
+                        <h2 class="h2 visually-hidden" id="ready-title">Supermicro Servers, Ready to Ship</h2>
                         <p class="lead">${ready.length} Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.</p>
                     </div>
                     <div class="ready-actions">
@@ -720,7 +721,7 @@ ${head}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=4">
+    <link rel="stylesheet" href="../product.css?v=5">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
@@ -956,7 +957,7 @@ ${relink(headBlock(page))}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=4">
+    <link rel="stylesheet" href="../product.css?v=5">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>

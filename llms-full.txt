@@ -2,7 +2,7 @@
 
 > Plan Man is a Dubai-based enterprise IT solutions provider and hardware supplier. We take projects from requirements and design through hardware supply, deployment and after-sales support for hospitality groups, universities, manufacturers and enterprises across the UAE, supplying servers, storage, GPUs and networking from all premium brands.
 
-Source: https://planman.ae/ · Generated 2026-12-03 · Contact: +971 58 522 5166 · sales@planmanme.com
+Source: https://planman.ae/ · Generated 2026-12-04 · Contact: +971 58 522 5166 · sales@planmanme.com
 
 ---
 
@@ -23,7 +23,7 @@ Dell HPE Lenovo NVIDIA Supermicro ASUS ASUSTOR MSI Cisco NetApp Pure Storage Syn
 
 In stock · ships in about 2 weeks
 
-### Servers, Ready to Ship
+### Supermicro Servers, Ready to Ship
 
 21 Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.
 
@@ -1861,10 +1861,15 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Large-scale AI inference: Eight NVIDIA Blackwell Ultra B300 GPUs serve the largest open models to many users at once.
-- LLM training and fine-tuning: HGX B300 with NVLink trains and fine-tunes foundation models on your own data.
-- Sovereign AI platforms: Keep national or regulated data in the UAE while running frontier-scale models.
-- AI factory building block: Scales out with InfiniBand or Spectrum-X networking into multi-node GPU clusters.
+- Scientific research: Accelerated computing for physics, chemistry, genomics and climate research.
+- Conversational AI: Chatbots, voice assistants and customer-service agents that answer in real time.
+- Business intelligence and analytics: GPU-accelerated analytics on large datasets for faster insight.
+- Drug discovery: Molecular simulation and AI models that speed up pharmaceutical research.
+- Finance and fraud detection: Real-time AI models that score transactions and flag fraud as it happens.
+- AI training and inference: Train foundation models and serve them at scale on NVIDIA HGX GPUs.
+- LLMs and generative AI: Train, fine-tune and serve large language models and generative AI for text, code and images.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
+- Autonomous vehicles: Train perception and driving models on large sensor datasets.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-822GS-NB3RT-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-822gs-nb3rt-01-g2)
 
@@ -1918,10 +1923,15 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Large-scale AI inference: Eight NVIDIA Blackwell Ultra B300 GPUs serve the largest open models to many users at once.
-- LLM training and fine-tuning: HGX B300 with NVLink trains and fine-tunes foundation models on your own data.
-- Sovereign AI platforms: Keep national or regulated data in the UAE while running frontier-scale models.
-- AI factory building block: Scales out with InfiniBand or Spectrum-X networking into multi-node GPU clusters.
+- Scientific research: Accelerated computing for physics, chemistry, genomics and climate research.
+- Conversational AI: Chatbots, voice assistants and customer-service agents that answer in real time.
+- Business intelligence and analytics: GPU-accelerated analytics on large datasets for faster insight.
+- Drug discovery: Molecular simulation and AI models that speed up pharmaceutical research.
+- Finance and fraud detection: Real-time AI models that score transactions and flag fraud as it happens.
+- AI training and inference: Train foundation models and serve them at scale on NVIDIA HGX GPUs.
+- LLMs and generative AI: Train, fine-tune and serve large language models and generative AI for text, code and images.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
+- Autonomous vehicles: Train perception and driving models on large sensor datasets.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-822GS-NB3RT-02-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-822gs-nb3rt-02-g2)
 
@@ -1976,10 +1986,15 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Large-scale AI inference: Eight Blackwell Ultra B300 GPUs with high-frequency EPYC 9575F hosts serve large models with low latency.
-- LLM training and fine-tuning: HGX B300 with NVLink trains and adapts foundation models on private data.
-- Scientific computing and HPC: GPU-accelerated simulation, genomics and climate modelling.
-- GPU cloud services: Rent GPU capacity to customers as a sovereign AI cloud in the region.
+- Scientific research: Accelerated computing for physics, chemistry, genomics and climate research.
+- Conversational AI: Chatbots, voice assistants and customer-service agents that answer in real time.
+- Business intelligence and analytics: GPU-accelerated analytics on large datasets for faster insight.
+- Drug discovery: Molecular simulation and AI models that speed up pharmaceutical research.
+- Finance and fraud detection: Real-time AI models that score transactions and flag fraud as it happens.
+- AI training and inference: Train foundation models and serve them at scale on NVIDIA HGX GPUs.
+- LLMs and generative AI: Train, fine-tune and serve large language models and generative AI for text, code and images.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
+- Autonomous vehicles: Train perception and driving models on large sensor datasets.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -8126GS-NB3RT-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-8126gs-nb3rt-01-g2)
 
@@ -2036,10 +2051,12 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- AI agent workflows (SaaS): Two RTX PRO 6000 Blackwell GPUs run the models behind AI agents and copilots in a SaaS product.
-- Private LLM inference: Host 70B-class open models on-premises for internal chat and document search.
-- Graphics and visualization: Virtual workstations, rendering and digital twins on professional GPUs.
-- Video analytics: Process many camera streams at once for security and operations.
+- Scientific research: Accelerated computing for physics, chemistry, genomics and climate research.
+- Model analysis: Run and compare AI and statistical models on large datasets.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
+- Research labs: A compact GPU system for university and corporate research teams.
+- Financial services: Risk calculations, trading platforms and core banking systems that need fast, reliable compute.
+- Edge AI: Run AI models close to where data is created, in offices, shops and sites, without sending it to the cloud.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-212GB-FNR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-212gb-fnr-01-g2)
 
@@ -2095,10 +2112,15 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- AI agent platform (PaaS): Four RTX PRO 6000 Blackwell GPUs power a shared platform where teams deploy their own AI agents and models.
-- Multi-model inference: Serve several LLMs, vision and speech models side by side.
-- Fine-tuning: Enough GPU memory to fine-tune mid-sized models on private data.
-- Virtual workstations: Share professional GPUs across designers and engineers.
+- Virtual desktops (VDI): Share professional GPUs across many virtual desktops for designers and engineers.
+- AI and deep-learning training: Train and fine-tune neural networks on your own data with professional NVIDIA GPUs.
+- Media and video streaming: GPU-accelerated transcoding and streaming of video at scale.
+- Cloud gaming: Render and stream games to players from the data center.
+- Animation and modelling: 3D animation, modelling and visual effects production.
+- Design and visualization: CAD, product design and architectural visualization on professional GPUs.
+- 3D rendering: Render frames and scenes quickly on professional NVIDIA GPUs.
+- Diagnostic imaging: AI-assisted analysis and 3D reconstruction of medical scans.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-422GA-NRT-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-422ga-nrt-01-g2)
 
@@ -2156,10 +2178,15 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- AI agent platform (PaaS): Eight RTX PRO 6000 Blackwell GPUs host a shared AI platform for many teams and customers.
-- Large-model inference: 768GB of combined GPU memory runs very large open models without a datacenter GPU cluster.
-- Fine-tuning and training: Train and adapt models on private data on-premises.
-- Digital twins and simulation: NVIDIA Omniverse, rendering and industrial simulation at scale.
+- Virtual desktops (VDI): Share professional GPUs across many virtual desktops for designers and engineers.
+- AI and deep-learning training: Train and fine-tune neural networks on your own data with professional NVIDIA GPUs.
+- Media and video streaming: GPU-accelerated transcoding and streaming of video at scale.
+- Cloud gaming: Render and stream games to players from the data center.
+- Animation and modelling: 3D animation, modelling and visual effects production.
+- Design and visualization: CAD, product design and architectural visualization on professional GPUs.
+- 3D rendering: Render frames and scenes quickly on professional NVIDIA GPUs.
+- Diagnostic imaging: AI-assisted analysis and 3D reconstruction of medical scans.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-422GA-NRT-02-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-422ga-nrt-02-g2)
 
@@ -2214,10 +2241,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- AI agent workflows (SaaS): Two RTX PRO 6000 Blackwell GPUs with room to add more as an AI product grows.
-- Private LLM inference: Serve open models on your own hardware with predictable cost.
-- Fine-tuning and RAG: Adapt models to company data and run retrieval pipelines next to the data.
-- Rendering and simulation: Professional GPUs for engineering visualization and 3D rendering.
+- AI and deep learning: Develop and run AI and deep-learning frameworks such as PyTorch and TensorFlow.
+- 3D rendering farm: Add rendering capacity for animation, architecture and product visualization.
+- Visualization and simulation: Engineering visualization, digital twins and simulation work.
+- Digital content creation: Video editing, motion graphics and media production.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -5126GS-TNRT-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-5126gs-tnrt-01-g2)
 
@@ -2937,10 +2965,13 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Bare-metal compute and IaaS: A 32-core Xeon 6 with 1TB of memory in 1U: rent out whole servers or carve them into large VMs for hosting customers.
-- Virtualization hosts: Enough memory per core to run dense VMware, Proxmox or Hyper-V clusters without running out of RAM before CPU.
-- Databases and ERP: Fast local NVMe and a large memory footprint keep SQL Server, PostgreSQL and SAP workloads in memory.
-- Kubernetes worker nodes: A compact, single-socket node that scales out a container platform one rack unit at a time.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Financial services: Risk calculations, trading platforms and core banking systems that need fast, reliable compute.
+- All-flash NVMe storage: Fast NVMe drives in a scale-out cluster for storage that keeps up with databases and VMs.
+- Enterprise applications: ERP, CRM, email and line-of-business systems in the data center.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- AI inference: Run trained AI models in production, from chat assistants to vision and recommendation systems.
+- Content delivery (CDN): Cache and deliver web content and video close to users with low latency.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-112H-TN-02-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-112h-tn-02-g2)
 
@@ -2996,10 +3027,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- In-memory databases: 96 EPYC cores and 768GB of DDR5-6400 suit SAP HANA, Redis and other databases that live in RAM.
-- Real-time analytics: 15.36TB of flash and high memory bandwidth keep BI dashboards and analytical queries responsive.
-- Data warehousing: One socket with very high core count lowers per-core licensing while still crunching large datasets.
-- Virtualization consolidation: Replace several older two-socket servers with one 2U system.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Software-defined storage: Pool drives across servers with Ceph, vSAN or MinIO into resilient shared storage.
+- AI inference and machine learning: Serve trained models and run classic machine-learning workloads on fast CPU cores and memory.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -2115HS-TNR-02-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-2115hs-tnr-02-g2)
 
@@ -3053,10 +3085,12 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Private cloud consolidation: 384 cores and 1.5TB of memory in 2U let you collapse racks of older hosts into a few servers.
-- Large VM and VDI farms: Hundreds of virtual desktops or VMs per server, with room to grow.
-- High-performance computing: Dense AMD EPYC cores for simulation, modelling and batch jobs.
-- Kubernetes and microservices: Thousands of containers per node for SaaS platforms and internal developer clouds.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Software-defined storage: Pool drives across servers with Ceph, vSAN or MinIO into resilient shared storage.
+- AI inference and machine learning: Serve trained models and run classic machine-learning workloads on fast CPU cores and memory.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -2126HS-TN-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-2126hs-tn-01-g2)
 
@@ -3109,10 +3143,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Private cloud and virtualization: Two 48-core Xeon 6 processors and 1TB of memory make a balanced VMware, Proxmox or OpenStack host.
-- Enterprise applications: Runs ERP, CRM and line-of-business databases side by side.
-- Hyper-converged infrastructure: NVMe bays in 2U suit vSAN, Nutanix or Ceph clusters that pool storage and compute.
-- Disaster recovery site: A capable standby host for replicating production workloads.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Software-defined storage: Pool drives across servers with Ceph, vSAN or MinIO into resilient shared storage.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-222H-TN-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-222h-tn-01-g2)
 
@@ -3160,10 +3195,12 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Bare-metal compute and IaaS: Two high-frequency EPYC 9355 processors and 1.5TB of memory in 1U for dedicated server hosting.
-- Latency-sensitive workloads: 3.55GHz base clocks suit trading systems, game servers and per-core-licensed databases.
-- Virtualization hosts: High memory per server for large VMs and dense consolidation.
-- CI/CD and build farms: Fast cores shorten compile and test times for development teams.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Software-defined storage: Pool drives across servers with Ceph, vSAN or MinIO into resilient shared storage.
+- AI inference and machine learning: Serve trained models and run classic machine-learning workloads on fast CPU cores and memory.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -1126HS-TN-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-1126hs-tn-01-g2)
 
@@ -3218,10 +3255,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Metadata node for AI storage: A 64-core EPYC with 384GB serves metadata and file services for parallel file systems feeding GPU clusters.
-- Compute node for AI pipelines: Data preparation, ETL and feature engineering ahead of GPU training.
-- Cloud and web infrastructure: Efficient single-socket 1U node for scale-out web, API and application tiers.
-- Software-defined storage controller: NVMe bays and fast networking for Ceph, MinIO or similar platforms.
+- Web server: Host websites, web applications and APIs efficiently.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Value IaaS: Cost-effective servers for infrastructure-as-a-service offerings and VPS hosting.
+- Data center: Standard rackmount design that fits existing racks, power and management tools.
+- Content delivery (CDN): Cache and deliver web content and video close to users with low latency.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -1115CS-TNR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-1115cs-tnr-01-g2)
 
@@ -3275,10 +3313,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Web hosting: An efficient 16-core 1U node for shared and VPS hosting, websites and web applications.
-- SMB infrastructure: File, print, domain controller, email and business applications for a growing company.
-- Application and API servers: Low power draw and a small footprint for front-end and middleware tiers.
-- Branch-office virtualization: A handful of VMs for a regional office on one dependable server.
+- Web server: Host websites, web applications and APIs efficiently.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Value IaaS: Cost-effective servers for infrastructure-as-a-service offerings and VPS hosting.
+- Data center: Standard rackmount design that fits existing racks, power and management tools.
+- Content delivery (CDN): Cache and deliver web content and video close to users with low latency.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -1115CS-TNR-02-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-1115cs-tnr-02-g2)
 
@@ -3321,10 +3360,10 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Financial services computing: Many independent blade nodes for risk models, back-testing and Monte Carlo simulation.
-- EDA and engineering simulation: High-clock Xeon 6 nodes for chip design, CFD and finite-element analysis.
-- 3D rendering farms: Scale rendering across blades in one chassis with shared power and networking.
-- AI and data processing: Dense compute for data preparation and CPU inference at scale.
+- Financial services (FSI): Risk models, back-testing and Monte Carlo simulation spread across many nodes.
+- AI workloads: Data preparation, CPU inference and AI pipelines across many compute nodes.
+- Electronic design automation (EDA): Chip design and verification jobs that need high-clock cores.
+- 3D rendering and simulation: Rendering, CFD and engineering simulation spread across blade nodes.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SBI-612B-1NE34-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sbi-612b-1ne34-01-g2)
 
@@ -3375,10 +3414,13 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Dedicated server hosting: Eight independent servers in 3U: rent each node out as its own bare-metal machine.
-- Cloud gaming: High-clock EPYC 4565P nodes at up to 5.7GHz for game servers and streaming sessions.
-- Web and application hosting: Many isolated nodes with low cost per server for hosting providers.
-- Edge and CDN nodes: Dense, power-efficient compute for caching and content delivery.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Web cache: Cache popular content to speed up websites and reduce bandwidth.
+- Web and colocation services: Many independent servers to rent out in a hosting or colocation business.
+- Content delivery (CDN): Cache and deliver web content and video close to users with low latency.
+- Download server: Serve software, updates and large files to many users at once.
+- Social network platforms: Scale-out web and application nodes for high-traffic online platforms.
+- Video streaming: Stream and transcode video to many viewers.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -3015MR-H8TNR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-3015mr-h8tnr-01-g2)
 
@@ -3430,10 +3472,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- SMB virtualization: An entry Xeon server for a few VMs: file server, domain controller and business applications.
-- Cloud infrastructure services: DNS, monitoring, backup and management services for a private cloud.
-- Branch-office server: A short-depth, quiet system that fits small server rooms.
-- Development and test: An affordable host for staging environments and lab work.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Data center deployments: Built for racks in a data center, with remote management and redundant options.
+- Entry GPU server: Room for a GPU to add graphics, video or AI acceleration at low cost.
+- Value IaaS: Cost-effective servers for infrastructure-as-a-service offerings and VPS hosting.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-511E-WR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-511e-wr-01-g2)
 
@@ -3486,10 +3529,9 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Remote and branch offices: A 1U server for file sharing, identity and local applications at a branch office.
-- Edge virtualization: Fast 4.5GHz cores for a few VMs close to where data is produced.
-- Network services: Firewall, VPN, DNS and DHCP appliances on standard hardware.
-- Small business server: An affordable, reliable first rack server.
+- Web hosting and applications: Host websites and business applications on a compact 1U server.
+- Email, firewall and application server: Run mail, security gateways and business applications in-house.
+- Small and medium businesses: An affordable, easy-to-manage server for a growing company.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -1015A-MT-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-1015a-mt-01-g2)
 
@@ -3647,10 +3689,13 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Big data analytics: 528TB of raw capacity in 2U for Hadoop, Spark and data-lake workloads.
-- Content repository: Store media libraries, documents and records at a low cost per terabyte.
-- Backup target: A large disk target for Veeam, Commvault and other backup software.
-- Video surveillance archive: Long retention for many camera streams.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
+- iSCSI SAN: Block storage shared over the network to servers and VMs.
+- Database processing and storage: Large capacity for databases and their backups.
+- Corporate database: Store company databases and records on high-capacity drives.
+- Storage appliance building block: A ready platform for NAS, backup or object-storage appliances.
+- Data center: Standard rackmount design that fits existing racks, power and management tools.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); ASG-2015S-E1CR24L-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/asg-2015s-e1cr24l-01-g2)
 
@@ -3706,10 +3751,14 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Storage for IaaS: Hybrid NVMe and HDD capacity to back virtual machines and cloud services.
-- Software-defined storage node: A building block for Ceph, MinIO or TrueNAS clusters.
-- File and object storage: Shared storage for teams, applications and archives.
-- Backup and replication: An affordable disk tier for backups and offsite copies.
+- Web server: Host websites, web applications and APIs efficiently.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Value IaaS: Cost-effective servers for infrastructure-as-a-service offerings and VPS hosting.
+- Data center: Standard rackmount design that fits existing racks, power and management tools.
+- Content delivery (CDN): Cache and deliver web content and video close to users with low latency.
+- DNS and gateway server: Network services such as DNS, DHCP and internet gateways.
+- Edge node: Storage and compute at a branch or edge site.
+- Firewall: Run firewall and network-security software on standard hardware.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -2015CS-TNR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-2015cs-tnr-01-g2)
 
@@ -6566,10 +6615,11 @@ Physical & environment:
 - Operating temperature: 15°C to 32°C (59°F to 90°F)
 
 Use cases: 
-- AI agent development: A Blackwell Ultra GPU and Grace CPU at the desk to build, test and run AI agents before deploying them.
-- Local model fine-tuning: Large unified memory to fine-tune big models without booking cluster time.
-- Research and prototyping: Datacenter-class performance in a liquid-cooled workstation for AI research teams.
-- Private AI for sensitive data: Keep models and data inside the office for regulated industries.
+- Research and national labs: Datacenter-class AI performance for research teams, at the desk.
+- AI inference and training: Train new models and serve them to users from the same system.
+- AI development: Build, test and fine-tune AI models at the desk before deploying them to a cluster.
+- Data science: Explore large datasets and train models with GPU acceleration.
+- Agentic AI: Develop and run AI agents that plan and carry out multi-step tasks, with models kept on your own hardware.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); ARS-511GD-NB-LCC-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/ars-511gd-nb-lcc-01-g2)
 
@@ -6652,10 +6702,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Private / sovereign AI endpoint: Run AI assistants and chat models on a desktop that keeps company documents on-premises, with nothing sent to a public cloud.
-- Local AI and automation for SMBs: The Core Ultra 7 with its built-in NPU runs small language models, transcription and document processing at the desk.
-- Developer workstation: 20 cores, 32GB of DDR5 and a 1TB NVMe SSD for coding, containers and testing AI apps locally.
-- Secure office desktop: Server-grade build quality and manageability for finance, legal and government users.
+- 3D graphics workstation: Design, CAD and 3D modelling at the desk.
+- Small business IT: File sharing, backups and business applications for a small office.
+- 2D and 3D content creation: Photo, video, graphic design and 3D content work.
+- Artificial intelligence: Run AI assistants, small language models and AI-powered tools locally, keeping data on-premises.
+- Edge AI: Run AI models close to where data is created, in offices, shops and sites, without sending it to the cloud.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-C542i-11302U datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-c542i-11302u)
 
@@ -6703,10 +6754,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Business desktop: Reliable everyday PC for office productivity, ERP clients and web applications.
-- Point-of-sale back office: Runs store management and accounting software in shops and branches.
-- Thin edge server: An EPYC 4004 processor with ECC memory support makes it dependable enough to host a small local service.
-- Reception and front desk: A compact, quiet machine for hotel and clinic front desks.
+- AI and deep learning: Develop and run AI and deep-learning frameworks such as PyTorch and TensorFlow.
+- 3D rendering farm: Add rendering capacity for animation, architecture and product visualization.
+- Visualization and simulation: Engineering visualization, digital twins and simulation work.
+- High-performance computing: Simulation, modelling and scientific calculations that need many fast cores.
+- Digital content creation: Video editing, motion graphics and media production.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -C521D-31101U datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-c521d-31101u)
 
@@ -6753,10 +6805,11 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Business AI desktop: A 6-core EPYC 4004 desktop for Copilot-style assistants and AI features in office software.
-- Finance and accounting: Dependable performance for spreadsheets, ERP and reporting tools.
-- Engineering office: Runs CAD viewers, project tools and documentation side by side.
-- Small office server: Doubles as a file or print server for a small team.
+- AI and deep learning: Develop and run AI and deep-learning frameworks such as PyTorch and TensorFlow.
+- 3D rendering farm: Add rendering capacity for animation, architecture and product visualization.
+- Visualization and simulation: Engineering visualization, digital twins and simulation work.
+- High-performance computing: Simulation, modelling and scientific calculations that need many fast cores.
+- Digital content creation: Video editing, motion graphics and media production.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -C521D-21101U datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-c521d-21101u)
 
@@ -6804,10 +6857,12 @@ Physical & environment:
 - Operating temperature: 10°C to 35°C (50°F to 95°F)
 
 Use cases: 
-- Compact AI-ready desktop: An 8-core Ryzen 9700X and 32GB of DDR5 in a slim tower for local AI tools and heavy multitasking.
-- Content creation: Fast cores for photo editing, video cutting and design work.
-- Software development: Quick builds and local containers for developers.
-- Space-limited offices: Slim tower that fits under desks and in shared workspaces.
+- Virtualization: Run many virtual machines on one server with VMware, Proxmox or Hyper-V, cutting hardware and power costs.
+- Software-defined storage: Pool drives across servers with Ceph, vSAN or MinIO into resilient shared storage.
+- AI inference and machine learning: Serve trained models and run classic machine-learning workloads on fast CPU cores and memory.
+- Cloud computing: A building block for private and public clouds, hosting VMs, containers and cloud services.
+- Enterprise server: A dependable general-purpose server for business applications, databases and file services.
+- High-performance computing (HPC): Simulation, modelling and scientific calculations that need many fast cores.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -C521D-11302U datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-c521d-11302u)
 
@@ -6931,10 +6986,10 @@ Physical & environment:
 - Operating temperature: 0°C to 40°C (32°F to 104°F) with 0.7 m/s airflow
 
 Use cases: 
-- Branch office server: A compact 16-core EPYC box that runs the applications of a branch office locally.
-- Retail store appliance: Point of sale, inventory and in-store analytics in one small, quiet system.
-- Edge virtualization: A few VMs close to where data is created, with no server room needed.
-- Network and security services: Firewall, SD-WAN and VPN on standard hardware.
+- Healthcare: Run clinical applications and medical imaging tools at hospitals and clinics.
+- Surveillance and security server: Record and analyse security camera footage on site.
+- AI inference: Run trained AI models in production, from chat assistants to vision and recommendation systems.
+- Digital signage and point of sale: Drive screens and tills in shops, hotels and restaurants.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); AS -E300-14GR-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/as%20-e300-14gr-01-g2)
 
@@ -6980,10 +7035,11 @@ Physical & environment:
 - Operating temperature: 0°C to 40°C (32°F to 104°F)
 
 Use cases: 
-- Self-checkout kiosks: Runs self-checkout and payment software reliably in retail stores.
-- Point of sale: A compact system for tills and order points.
-- Digital signage: Drives in-store screens and menu boards.
-- Retail edge analytics: Counts footfall and monitors shelves with local AI.
+- Video surveillance: Record and manage CCTV footage from many cameras.
+- Embedded system: A compact computer built into machines, kiosks and equipment.
+- Digital signage and point of sale: Drive screens and tills in shops, hotels and restaurants.
+- DVR / NVR: Network video recorder for security cameras.
+- Office server: File sharing, printing and small business applications for an office.
 
 Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-111AD-HN2-01-G2 datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-111ad-hn2-01-g2)
 
