@@ -837,17 +837,17 @@ window.PRODUCTS = [
         ]
     },
     {
-        id: "smc-gold-sys-422ga-nrt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-422ga-nrt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'ready', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-422ga-nrt-02-g2.webp', imgSize: [500, 216],
         name: "Supermicro 4U 8-GPU System SYS-422GA-NRT-02-G2",
-        summary: "Made-to-order Gold Series 4U 8-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6962P, 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 8.64TB flash storage.",
+        summary: "In-stock Gold Series 4U 8-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6962P, 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 8.64TB flash storage.",
         specs: [
             ["GPUs", "8× NVIDIA RTX PRO 6000 Blackwell Server Edition"],
             ["CPUs", "2× Intel Xeon 6962P (144C/2.7GHz)"],
             ["Memory", "1.5TB DDR5-6400"],
             ["Networking", "2-port 400GbE & 2-port 200GbE"],
             ["Form factor", "4U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "In stock, ships in about 2 weeks"]
         ]
     },
     {
