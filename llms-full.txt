@@ -25,9 +25,9 @@ In stock · ships in about 2 weeks
 
 ### Supermicro Servers, Ready to Ship
 
-21 Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.
+20 Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.
 
-See all 21 in stock
+See all 20 in stock
 Your order
 
 Supermicro · Rack & Multi-Node Servers
@@ -48,9 +48,9 @@ Order now
 
 Supermicro · GPU & AI Servers
 
-#### Supermicro 4U 8-GPU System SYS-422GA-NRT-02-G2
+#### Supermicro 5U 2-GPU System AS -5126GS-TNRT-01-G2
 
-8× NVIDIA RTX PRO 6000 Blackwell Server Edition · 2× Intel Xeon 6962P (144C/2.7GHz)
+2× NVIDIA RTX PRO 6000 Blackwell Server Edition · 2× AMD EPYC 9355 (32C/3.55GHz)
 
 Order now
 
@@ -2129,7 +2129,7 @@ Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-seri
 Page: https://planman.ae/products/smc-gold-sys-422ga-nrt-02-g2.html
 Model: SYS-422GA-NRT-02-G2
 
-In-stock Gold Series 4U 8-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6962P, 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 8.64TB flash storage.
+Made-to-order Gold Series 4U 8-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6962P, 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 8.64TB flash storage.
 
 The Supermicro SYS-422GA-NRT-02-G2 is a pre-configured Gold Series GPU SuperServer, recommended by Supermicro for PaaS - Agent Flow AI Inference. It ships with 2× Intel Xeon 6962P (144C/2.7GHz), 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 of memory and 2× 3.84TB NVMe SSD, 1× 960GB M.2 NVMe SSD, with networking (2× 1-port 400GbE/400G NDR; 1× 2-port 200GbE/NDR200; 1× 2-port 10GbE RJ45) already installed.
 
