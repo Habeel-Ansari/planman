@@ -1,0 +1,5 @@
+
+# Supplier price lists and stock sheets are confidential: never commit them to the public site
+*.xlsx
+*.xls
+*.csv
