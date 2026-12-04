@@ -3786,7 +3786,7 @@ Use cases:
 - Video surveillance and media archives: Store footage and media from hundreds of cameras or production teams.
 - Data lakes for AI and analytics: Hold the raw data that feeds AI training and analytics pipelines.
 
-Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series)
+Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SSG-542B-DE1CR90 datasheet (https://www.supermicro.com/en/products/system/datasheet/ssg-542b-de1cr90)
 
 #### ASUS Storage Solutions (ASUS)
 
@@ -7067,7 +7067,7 @@ Use cases:
 - Edge AI inference with the integrated NPU: Run vision and language models locally without a separate GPU.
 - Digital signage and kiosks: Drives screens and self-service kiosks in public spaces.
 
-Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series)
+Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); SYS-E300-14AR datasheet (https://www.supermicro.com/en/products/system/datasheet/sys-e300-14ar)
 
 #### Supermicro Fanless Edge AI System ARS-E103-JONX-H2-01-G2 (Supermicro)
 
@@ -7093,7 +7093,7 @@ Use cases:
 - Industrial inspection on the factory floor: Spots defects on production lines in real time.
 - Robotics and autonomous machines: On-board AI for robots, AMRs and drones.
 
-Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series)
+Source: Supermicro Gold Series (https://www.supermicro.com/en/products/gold-series); ARS-E103-JONX-H2 datasheet (https://www.supermicro.com/en/products/system/datasheet/ars-e103-jonx-h2)
 
 #### ASUS Edge & Tower Servers (ASUS)
 
