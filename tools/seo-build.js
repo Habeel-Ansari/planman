@@ -185,7 +185,7 @@ const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-
 const shopCss = (html, prefix = '') => html.replace(/\s*<link rel="stylesheet" href="(?:\.\.\/)?shop\.css[^"]*">/, '')
   .replace(/(<link rel="stylesheet" href="(?:\.\.\/)?apple\.css[^"]*">)/, `$1\n    <link rel="stylesheet" href="${prefix}shop.css?v=${SHOP_CSS_VERSION}">`);
 // Bump when shop.css (stock badges, quantity picker, order page) changes; every page links it with this version
-const SHOP_CSS_VERSION = 3;
+const SHOP_CSS_VERSION = 4;
 const cardClass = (p) => `product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}`;
 // In-stock products first, keeping the catalog's order otherwise
 const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
@@ -492,32 +492,52 @@ function prebookHtml() {
     </section>`;
 }
 // Ready to ship: the in-stock Supermicro systems (stock: 'ready'), right under the brands strip.
-const READY_PROMO = 8;
 function readyHtml() {
   const ready = PRODUCTS.filter((p) => stockOf(p) === 'ready');
   if (!ready.length) return '';
   // one of each kind first (compute, AI, storage, edge, desktop), so the banner shows the range rather than eight 1U servers
+  // Every in-stock model in one sideways-scrolling row: photographed models first, one of each kind leading
   const picks = [];
-  const shown = ready.filter((p) => p.img);
-  for (const p of shown) if (picks.length < READY_PROMO && !picks.some((q) => q.cat === p.cat)) picks.push(p);
-  for (const p of shown) if (picks.length < READY_PROMO && !picks.includes(p)) picks.push(p);
+  const shown = [...ready.filter((p) => p.img), ...ready.filter((p) => !p.img)];
+  for (const p of shown) if (!picks.some((q) => q.cat === p.cat)) picks.push(p);
+  for (const p of shown) if (!picks.includes(p)) picks.push(p);
   const collection = landingUrl('collection', 'gold').slice(1);
+  const card = (p) => {
+    const model = (PRODUCT_DETAILS[p.id] || {}).model || p.name.split(' ').pop();
+    const family = p.name.replace(/^Supermicro /, '').replace(model, '').trim() || p.name;
+    const img = p.img
+      ? `<img src="${p.img}"${srcset(p, '', '(max-width: 600px) 170px, 210px')} alt="" width="${p.imgSize[0]}" height="${p.imgSize[1]}" loading="lazy" decoding="async">`
+      : `<i class="ph ${p.icon || 'ph-cube'}" aria-hidden="true"></i>`;
+    return `
+                    <li><a class="ready-card" href="products/${p.id}.html">
+                        <span class="ready-card-img">${img}</span>
+                        <span class="ready-card-cat">${esc(CATEGORIES[p.cat])}</span>
+                        <h3>${esc(family)}</h3>
+                        <span class="ready-card-model">${esc(model)}</span>
+                        <span class="ready-card-foot"><span class="ready-card-stock"><span class="ready-dot" aria-hidden="true"></span>In stock</span><span class="ready-card-go">Order <i class="ph ph-arrow-right" aria-hidden="true"></i></span></span>
+                    </a></li>`;
+  };
   return `    <section class="ready-ship" id="ready-to-ship" aria-labelledby="ready-title">
         <div class="container">
-            <div class="ready-panel">
-                <a class="ready-banner" href="${collection}"><img src="assets/banners/supermicro-ready-to-ship.webp" srcset="assets/banners/supermicro-ready-to-ship-960.webp 960w, assets/banners/supermicro-ready-to-ship.webp 1920w" sizes="(max-width: 1320px) 94vw, 1240px" alt="Plan Man and Supermicro: ready-to-ship servers for your complete project needs, with special pricing. Wide range of platforms, shorter lead times, project-ready configurations. Check availability." width="1920" height="819" loading="lazy" decoding="async"></a>
+            <div class="ready-panel force-dark">
+                <a class="ready-banner" href="${collection}"><img src="assets/banners/supermicro-ready-to-ship.webp" srcset="assets/banners/supermicro-ready-to-ship-960.webp 960w, assets/banners/supermicro-ready-to-ship.webp 1920w" sizes="(max-width: 1320px) 90vw, 1180px" alt="Plan Man and Supermicro: ready-to-ship servers for your complete project needs, with special pricing. Wide range of platforms, shorter lead times, project-ready configurations. Check availability." width="1920" height="819" loading="lazy" decoding="async"></a>
                 <div class="ready-head">
                     <div>
-                        <span class="ready-pill"><i class="ph ph-truck" aria-hidden="true"></i>In stock · ships in about 2 weeks</span>
-                        <h2 class="h2 visually-hidden" id="ready-title">Supermicro Servers, Ready to Ship</h2>
-                        <p class="lead">${ready.length} Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.</p>
+                        <span class="ready-pill"><span class="ready-dot" aria-hidden="true"></span>In stock · ships in about 2 weeks</span>
+                        <h2 class="h2" id="ready-title">Supermicro, Ready to Ship</h2>
+                        <p class="lead">${ready.length} Gold Series systems in stock now: rack, GPU, storage, edge and desktop, pre-configured and tested. Add the quantity you need and we confirm price and delivery by email.</p>
                     </div>
                     <div class="ready-actions">
-                        <a class="btn btn-primary" href="${collection}">See all ${ready.length} in stock <i class="ph ph-arrow-right"></i></a>
-                        <a class="btn btn-ghost" href="order.html">Your order</a>
+                        <a class="btn btn-primary" href="${collection}">See all ${ready.length} <i class="ph ph-arrow-right"></i></a>
+                        <div class="ready-arrows">
+                            <button type="button" class="ready-arrow" data-scroll="-1" aria-controls="ready-track" aria-label="Scroll back" disabled><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+                            <button type="button" class="ready-arrow" data-scroll="1" aria-controls="ready-track" aria-label="Scroll forward"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+                        </div>
                     </div>
                 </div>
-                <div class="ready-grid">${picks.map((p) => promoCard(p, 'Order now', twoSpecs, 'ready-card')).join('')}
+                <div class="ready-rail at-start">
+                    <ul class="ready-track reveal-stagger" id="ready-track" tabindex="0" aria-label="In-stock Supermicro systems, scroll sideways for more">${picks.map(card).join('')}
+                    </ul>
                 </div>
             </div>
         </div>

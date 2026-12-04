@@ -396,3 +396,27 @@ window.PMOrder = (function () {
         if (entry.isIntersecting) btn.setAttribute('tabindex', '-1'); else btn.removeAttribute('tabindex');
     }).observe(box);
 })();
+
+// ---------- Home: in-stock Supermicro row (arrow buttons and edge fades) ----------
+(function () {
+    const track = document.getElementById('ready-track');
+    if (!track) return;
+    const rail = track.parentElement;
+    const back = document.querySelector('.ready-arrow[data-scroll="-1"]');
+    const fwd = document.querySelector('.ready-arrow[data-scroll="1"]');
+    const update = () => {
+        const max = track.scrollWidth - track.clientWidth - 2;
+        const atStart = track.scrollLeft <= 2, atEnd = track.scrollLeft >= max;
+        rail.classList.toggle('at-start', atStart);
+        rail.classList.toggle('at-end', atEnd);
+        if (back) back.disabled = atStart;
+        if (fwd) fwd.disabled = atEnd;
+    };
+    [back, fwd].forEach((btn) => btn && btn.addEventListener('click', () => {
+        const step = Math.max(track.clientWidth * 0.8, 220) * Number(btn.dataset.scroll);
+        track.scrollBy({ left: step, behavior: reduceMotion ? 'auto' : 'smooth' });
+    }));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+})();

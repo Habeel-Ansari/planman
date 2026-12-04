@@ -23,76 +23,158 @@ Dell HPE Lenovo NVIDIA Supermicro ASUS ASUSTOR MSI Cisco NetApp Pure Storage Syn
 
 In stock · ships in about 2 weeks
 
-### Supermicro Servers, Ready to Ship
+### Supermicro, Ready to Ship
 
-21 Supermicro Gold Series systems are in stock now: rack servers, GPU servers for AI, storage, edge systems and desktops, pre-configured and tested. Pick a quantity, add it to your order and send it to us. We confirm price and delivery by email.
+21 Gold Series systems in stock now: rack, GPU, storage, edge and desktop, pre-configured and tested. Add the quantity you need and we confirm price and delivery by email.
 
-See all 21 in stock
-Your order
+See all 21
 
-Supermicro · Rack & Multi-Node Servers
+- Rack & Multi-Node Servers
 
-#### Supermicro 1U Hyper SYS-112H-TN-02-G2
+#### 1U Hyper
 
-1× Intel Xeon 6731P (32C/2.5GHz) · 1TB DDR5-6000
+SYS-112H-TN-02-G2
+In stock Order
 
-Order now
+- Desktops & Client PCs
 
-Supermicro · Desktops & Client PCs
+#### Mid-Tower AI PC
 
-#### Supermicro Mid-Tower AI PC SYS-C542i-11302U
+SYS-C542i-11302U
+In stock Order
 
-1× Intel Core Ultra 7 Processor 265 (20C/5.3GHz) · 32GB DDR5-5600
+- GPU & AI Servers
 
-Order now
+#### 4U 8-GPU System
 
-Supermicro · GPU & AI Servers
+SYS-422GA-NRT-02-G2
+In stock Order
 
-#### Supermicro 4U 8-GPU System SYS-422GA-NRT-02-G2
+- Storage
 
-8× NVIDIA RTX PRO 6000 Blackwell Server Edition · 2× Intel Xeon 6962P (144C/2.7GHz)
+#### 2U Simply Double
 
-Order now
+ASG-2015S-E1CR24L-01-G2
+In stock Order
 
-Supermicro · Storage
+- Edge Systems
 
-#### Supermicro 2U Simply Double ASG-2015S-E1CR24L-01-G2
+#### Compact Edge System
 
-528TB · 24× 22TB 3.5" SAS3 HDD; 1× 960GB 2.5" SATA SSD
+AS -E300-14GR-01-G2
+In stock Order
 
-Order now
+- Rack & Multi-Node Servers
 
-Supermicro · Edge Systems
+#### 2U Hyper
 
-#### Supermicro Compact Edge System AS -E300-14GR-01-G2
+AS -2115HS-TNR-02-G2
+In stock Order
 
-1× AMD EPYC 4545P (16C/3.0GHz) · 32GB DDR5-5600
+- Rack & Multi-Node Servers
 
-Order now
+#### 2U Hyper
 
-Supermicro · Rack & Multi-Node Servers
+AS -2126HS-TN-01-G2
+In stock Order
 
-#### Supermicro 2U Hyper AS -2115HS-TNR-02-G2
+- Rack & Multi-Node Servers
 
-1× AMD EPYC 9655P (96C/2.6GHz) · 768GB DDR5-6400
+#### 2U Hyper
 
-Order now
+SYS-222H-TN-01-G2
+In stock Order
 
-Supermicro · Rack & Multi-Node Servers
+- Rack & Multi-Node Servers
 
-#### Supermicro 2U Hyper AS -2126HS-TN-01-G2
+#### 1U Hyper
 
-2× AMD EPYC 9965 (192C/2.25GHz) · 1.5TB DDR5-6400
+AS -1126HS-TN-01-G2
+In stock Order
 
-Order now
+- Rack & Multi-Node Servers
 
-Supermicro · Rack & Multi-Node Servers
+#### 1U CloudDC
 
-#### Supermicro 2U Hyper SYS-222H-TN-01-G2
+AS -1115CS-TNR-02-G2
+In stock Order
 
-2× Intel Xeon 6740P (48C/2.1GHz) · 1TB DDR5-6400
+- Rack & Multi-Node Servers
 
-Order now
+#### 3U 8-Node MicroCloud
+
+AS -3015MR-H8TNR-01-G2
+In stock Order
+
+- Rack & Multi-Node Servers
+
+#### 1U WIO
+
+SYS-511E-WR-01-G2
+In stock Order
+
+- Desktops & Client PCs
+
+#### Slim Tower System
+
+AS -C521D-31101U
+In stock Order
+
+- Desktops & Client PCs
+
+#### Slim Tower System
+
+AS -C521D-21101U
+In stock Order
+
+- Desktops & Client PCs
+
+#### Slim Tower System
+
+AS -C521D-11302U
+In stock Order
+
+- GPU & AI Servers
+
+#### 5U 2-GPU System
+
+AS -5126GS-TNRT-01-G2
+In stock Order
+
+- Storage
+
+#### 2U CloudDC
+
+AS -2015CS-TNR-01-G2
+In stock Order
+
+- Edge Systems
+
+#### 1U Ultra-Short Depth
+
+SYS-111AD-HN2-01-G2
+In stock Order
+
+- Storage
+
+#### 4U 2-Node Top-Loading
+
+SSG-542B-DE1CR90-01-G2
+In stock Order
+
+- Edge Systems
+
+#### Compact Edge System
+
+SYS-E300-14AR-01-G2
+In stock Order
+
+- Edge Systems
+
+#### Fanless Edge AI System
+
+ARS-E103-JONX-H2-01-G2
+In stock Order
 
 Pre-booking now open
 
@@ -1239,7 +1321,7 @@ Infrastructure:
 
 Use cases: Agentic AI and deep-reasoning inference, Long-context LLM serving, Mixture-of-experts training, Trillion-parameter post-training, AI factories for cloud and sovereign AI, Scientific computing and AI for science.
 
-Source: NVIDIA Vera Rubin NVL72 (https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/)
+Source: NVIDIA Vera Rubin NVL72 (https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/); NVIDIA Vera Rubin datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf)
 
 #### NVIDIA DGX Vera Rubin NVL72 (NVIDIA)
 
@@ -1274,7 +1356,7 @@ Software & support:
 
 Use cases: Frontier and foundation model training, Long-context enterprise inference, Reasoning and agentic AI, Turnkey AI factories and DGX SuperPOD.
 
-Source: NVIDIA DGX Vera Rubin NVL72 (https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/)
+Source: NVIDIA DGX Vera Rubin NVL72 (https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/); DGX Vera Rubin NVL72 datasheet (https://resources.nvidia.com/en-us-dgx-systems/dgx-vera-rubin-nvl72-datasheet)
 
 #### NVIDIA GB300 NVL72 (NVIDIA)
 
@@ -1310,7 +1392,7 @@ Tensor performance:
 
 Use cases: AI reasoning and test-time scaling, Long-context LLM inference, Real-time video generation, Physical AI and world foundation models, Enterprise and cloud AI factories.
 
-Source: NVIDIA GB300 NVL72 (https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
+Source: NVIDIA GB300 NVL72 (https://www.nvidia.com/en-us/data-center/gb300-nvl72/); NVIDIA Blackwell Ultra datasheet (https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet)
 
 #### NVIDIA GB200 NVL72 (NVIDIA)
 
@@ -1347,7 +1429,7 @@ GB200 Grace Blackwell Superchip:
 
 Use cases: Real-time trillion-parameter LLM inference, Mixture-of-experts training, HPC and scientific computing, Database and data-processing acceleration, Converged AI and HPC factories.
 
-Source: NVIDIA GB200 NVL72 (https://www.nvidia.com/en-us/data-center/gb200-nvl72/)
+Source: NVIDIA GB200 NVL72 (https://www.nvidia.com/en-us/data-center/gb200-nvl72/); NVIDIA Blackwell datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/y441155802qub41q118b2852i557jem5.pdf)
 
 #### Supermicro NVIDIA GB300 NVL72 SuperCluster (Supermicro)
 
@@ -1454,7 +1536,7 @@ Networking:
 
 Use cases: Trillion-parameter LLMs, Mixture-of-experts models, AI reasoning, Hyperscale and national AI clouds, Research institutions.
 
-Source: ASUS XA GB721-E2 (https://servers.asus.com/products/asus-ai-pod/nvidia-grace-blackwell-ultra/XA-GB721-E2); ASUS AI POD with NVIDIA GB300 NVL72 (https://www.asus.com/event/nvidia-gb300-nvl72/)
+Source: ASUS XA GB721-E2 (https://servers.asus.com/products/asus-ai-pod/nvidia-grace-blackwell-ultra/XA-GB721-E2); ASUS AI POD with NVIDIA GB300 NVL72 (https://www.asus.com/event/nvidia-gb300-nvl72/); XA GB721-E2 (GB300 NVL72) datasheet (https://dlcdnet.asus.com/pub/ASUS/server/XA%20GB721-E2/Datasheet/DataSheet_nvidia-gb300-nvl72_XA_GB721-E2_20250904.pdf)
 
 ### GPU & AI Servers
 
@@ -1496,7 +1578,7 @@ Per Rubin GPU:
 
 Use cases: Token-factory inference for agentic AI, Mixture-of-experts pre-training, LLM training and fine-tuning, Data analytics, HPC and scientific computing.
 
-Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/)
+Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/); NVIDIA Vera Rubin datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf)
 
 #### NVIDIA DGX Rubin NVL8 (NVIDIA)
 
@@ -1560,7 +1642,7 @@ Tensor performance:
 
 Use cases: AI reasoning and LLM inference, Model training and fine-tuning, Enterprise AI factories, Transformer model acceleration, HPC.
 
-Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/)
+Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/); NVIDIA Blackwell Ultra datasheet (https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet)
 
 #### NVIDIA HGX B200 (NVIDIA)
 
@@ -1591,7 +1673,7 @@ Tensor performance:
 
 Use cases: LLM training and fine-tuning, High-volume inference, HPC and scientific computing, Data analytics pipelines, General accelerated computing.
 
-Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/)
+Source: NVIDIA HGX platform (https://www.nvidia.com/en-us/data-center/hgx/); NVIDIA Blackwell datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/y441155802qub41q118b2852i557jem5.pdf)
 
 #### Supermicro 8U Air-Cooled HGX B300 System (Supermicro)
 
@@ -2288,7 +2370,7 @@ Chassis & power:
 
 Use cases: Large-scale AI training, Generative AI inference, HPC, GPU clusters with InfiniBand.
 
-Source: ASUS XA NB3I-E12 (https://servers.asus.com/products/servers/gpu-servers/XA-NB3I-E12); XA NB3I-E12 specifications (https://servers.asus.com/products/detail/specifications/XA-NB3I-E12)
+Source: ASUS XA NB3I-E12 (https://servers.asus.com/products/servers/gpu-servers/XA-NB3I-E12); XA NB3I-E12 specifications (https://servers.asus.com/products/detail/specifications/XA-NB3I-E12); XA NB3I-E12 datasheet (https://dlcdnets.asus.com/pub/ASUS/server/XA%20NB3I-E12/DataSheet/Datasheet_XA_NB3I-E12_NVIDIA_HGX_B300_AC_V1.pdf)
 
 #### ASUS ESC8000A-E13X (ASUS)
 
@@ -2325,7 +2407,7 @@ Chassis & power:
 
 Use cases: Agentic AI and LLM inference, Industrial simulation and digital twins, Enterprise AI factories, Rendering and visualisation.
 
-Source: ASUS ESC8000A-E13X (https://servers.asus.com/products/servers/gpu-servers/ESC8000A-E13X); ESC8000A-E13X specifications (https://servers.asus.com/products/detail/specifications/ESC8000A-E13X)
+Source: ASUS ESC8000A-E13X (https://servers.asus.com/products/servers/gpu-servers/ESC8000A-E13X); ESC8000A-E13X specifications (https://servers.asus.com/products/detail/specifications/ESC8000A-E13X); ESC8000A-E13X datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC8000A-E13X/Datasheet/Datasheet_ESC8000A-E13X_NVIDIA_RTX_PRO_6000_V1.pdf)
 
 #### ASUS ESC8000-E12P (ASUS)
 
@@ -2362,7 +2444,7 @@ Chassis & power:
 
 Use cases: Enterprise AI training and inference, Machine learning, HPC, GPU virtualisation.
 
-Source: ASUS ESC8000-E12P (https://servers.asus.com/products/detail/overview/ESC8000-E12P); ESC8000-E12P specifications (https://servers.asus.com/products/detail/specifications/ESC8000-E12P)
+Source: ASUS ESC8000-E12P (https://servers.asus.com/products/detail/overview/ESC8000-E12P); ESC8000-E12P specifications (https://servers.asus.com/products/detail/specifications/ESC8000-E12P); ESC8000-E12P datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC8000-E12P/DataSheet/Datasheet_ESC8000-E12P_NVIDIA_RTX_PRO_6000_H200_NVL_V1.pdf)
 
 #### ASUS ESC8000A-E13 (ASUS)
 
@@ -2399,7 +2481,7 @@ Chassis & power:
 
 Use cases: AI training and inference, Machine learning, HPC, Large in-memory computing, NVIDIA Omniverse.
 
-Source: ASUS ESC8000A-E13 (https://servers.asus.com/products/detail/overview/ESC8000A-E13); ESC8000A-E13 specifications (https://servers.asus.com/products/detail/specifications/ESC8000A-E13)
+Source: ASUS ESC8000A-E13 (https://servers.asus.com/products/detail/overview/ESC8000A-E13); ESC8000A-E13 specifications (https://servers.asus.com/products/detail/specifications/ESC8000A-E13); ESC8000A-E13 datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC8000A-E13/Datasheet/ESC8000A-E13_NVIDIA_RTX_PRO_6000_H200_NVL_V2.pdf)
 
 #### ASUS ESC A8A-E12U (ASUS)
 
@@ -2434,7 +2516,7 @@ Chassis & power:
 
 Use cases: Large-model training, High-density AI inference, HPC, Open-source AI on ROCm.
 
-Source: ASUS ESC A8A-E12U (https://servers.asus.com/products/detail/overview/ESC-A8A-E12U); ESC A8A-E12U specifications (https://servers.asus.com/products/detail/specifications/ESC-A8A-E12U)
+Source: ASUS ESC A8A-E12U (https://servers.asus.com/products/detail/overview/ESC-A8A-E12U); ESC A8A-E12U specifications (https://servers.asus.com/products/detail/specifications/ESC-A8A-E12U); ESC A8A-E12U datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC%20A8A-E12U/Datasheet/Datasheet_SF_ESC_A8A-E12U_20250221.pdf)
 
 #### ASUS ESC4000A-E12 (ASUS)
 
@@ -2470,7 +2552,7 @@ Chassis & power:
 
 Use cases: AI inference, VDI and virtual workstations, Machine learning, HPC.
 
-Source: ASUS ESC4000A-E12 (https://servers.asus.com/products/detail/overview/ESC4000A-E12); ESC4000A-E12 specifications (https://servers.asus.com/products/detail/specifications/ESC4000A-E12)
+Source: ASUS ESC4000A-E12 (https://servers.asus.com/products/detail/overview/ESC4000A-E12); ESC4000A-E12 specifications (https://servers.asus.com/products/detail/specifications/ESC4000A-E12); ESC4000A-E12 datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC4000A-E12/Datasheet/Datasheet_ESC4000A-E12_NVIDIA_PRO_6000MaxQ_V1.pdf)
 
 #### ASUS ESC4000-E11 (ASUS)
 
@@ -2508,7 +2590,7 @@ Chassis & power:
 
 Use cases: AI training and inference, HPC, VDI, Engineering simulation.
 
-Source: ASUS ESC4000-E11 (https://servers.asus.com/products/detail/overview/ESC4000-E11); ESC4000-E11 specifications (https://servers.asus.com/products/detail/specifications/ESC4000-E11)
+Source: ASUS ESC4000-E11 (https://servers.asus.com/products/detail/overview/ESC4000-E11); ESC4000-E11 specifications (https://servers.asus.com/products/detail/specifications/ESC4000-E11); ESC4000-E11 datasheet (https://dlcdnets.asus.com/pub/ASUS/server/ESC4000-E11/Datasheet/Datasheet_ESC4000-E11_NVIDIA_PRO_6000MaxQ_V1.pdf)
 
 ### Data Center GPUs
 
@@ -2547,7 +2629,7 @@ Memory & board:
 
 Use cases: Agentic and generative AI inference, Physical AI and OpenUSD digital twins, Rendering and neural graphics, Scientific computing and data analytics, Video processing and live broadcast, Virtual workstations.
 
-Source: NVIDIA RTX PRO 6000 Blackwell Server Edition (https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/)
+Source: NVIDIA RTX PRO 6000 Blackwell Server Edition (https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/); RTX PRO 6000 Blackwell Server Edition datasheet (https://resources.nvidia.com/en-us-rtx-pro-6000)
 
 #### NVIDIA RTX PRO 4500 Blackwell Server Edition (NVIDIA)
 
@@ -2587,7 +2669,7 @@ Memory & board:
 
 Use cases: Small and medium LLM inference, Vector database and AI search, Vision AI agents and video analytics, Video streaming and transcoding, Virtual workstations (vGPU), Data science.
 
-Source: NVIDIA RTX PRO 4500 Blackwell Server Edition (https://www.nvidia.com/en-us/data-center/rtx-pro-4500-blackwell-server-edition/)
+Source: NVIDIA RTX PRO 4500 Blackwell Server Edition (https://www.nvidia.com/en-us/data-center/rtx-pro-4500-blackwell-server-edition/); RTX PRO 4500 Blackwell Server Edition datasheet (https://resources.nvidia.com/en-us-rtx-pro-6000/data-center-datasheet-rtx-pro-4500)
 
 #### NVIDIA H200 NVL (NVIDIA)
 
@@ -2623,7 +2705,7 @@ Board & features:
 
 Use cases: Enterprise LLM inference, Retrieval-augmented generation (RAG), Fine-tuning, HPC simulation and research, Computer vision and speech AI.
 
-Source: NVIDIA H200 (https://www.nvidia.com/en-us/data-center/h200/)
+Source: NVIDIA H200 (https://www.nvidia.com/en-us/data-center/h200/); NVIDIA H200 datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/5o2qgy5d2835ve2pm11i62kv8mphqta8.pdf)
 
 #### NVIDIA L40S (NVIDIA)
 
@@ -2663,7 +2745,7 @@ Memory & board:
 
 Use cases: Generative AI inference, LLM fine-tuning, Rendering and 3D graphics, NVIDIA Omniverse and OpenUSD, Video encoding and streaming, Image generation.
 
-Source: NVIDIA L40S (https://www.nvidia.com/en-us/data-center/l40s/)
+Source: NVIDIA L40S (https://www.nvidia.com/en-us/data-center/l40s/); NVIDIA L40S datasheet (https://resources.nvidia.com/en-us-l40s/l40s-datasheet-28413)
 
 ### AI Networking
 
@@ -2690,7 +2772,7 @@ SuperNICs & cabling:
 
 Use cases: Scale-out fabric for GPU clusters, Trillion-parameter model training, HPC and scientific computing, Multi-site AI factories.
 
-Source: NVIDIA Quantum-X800 InfiniBand (https://www.nvidia.com/en-us/networking/products/infiniband/quantum-x800/)
+Source: NVIDIA Quantum-X800 InfiniBand (https://www.nvidia.com/en-us/networking/products/infiniband/quantum-x800/); Quantum-X800 InfiniBand switches datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/35m40gksfm2l23257j071cjd655b37w0.pdf)
 
 #### NVIDIA Spectrum-X Ethernet (NVIDIA)
 
@@ -2715,7 +2797,7 @@ SuperNICs:
 
 Use cases: GPU-to-GPU fabrics for distributed training, Multi-tenant AI cloud, AI storage fabrics, Multi-site AI factories.
 
-Source: NVIDIA Spectrum-X Ethernet (https://www.nvidia.com/en-us/networking/spectrumx/)
+Source: NVIDIA Spectrum-X Ethernet (https://www.nvidia.com/en-us/networking/spectrumx/); Spectrum-X Ethernet datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/4l41eu3ki320p365ls50g3qo0v5x56il.pdf)
 
 #### NVIDIA ConnectX-8 SuperNIC (NVIDIA)
 
@@ -2739,7 +2821,7 @@ Host & form factor:
 
 Use cases: East-west GPU compute fabric, Blackwell and Blackwell Ultra clusters, Quantum-X800 and Spectrum-X networks, Hyperscale AI factories.
 
-Source: NVIDIA SuperNICs (https://www.nvidia.com/en-us/networking/products/ethernet/supernic/); ConnectX-8 SuperNIC user manual (https://docs.nvidia.com/networking/display/connectx8supernic)
+Source: NVIDIA SuperNICs (https://www.nvidia.com/en-us/networking/products/ethernet/supernic/); ConnectX-8 SuperNIC user manual (https://docs.nvidia.com/networking/display/connectx8supernic); ConnectX-8 SuperNIC datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/335j4q8w18mbs6q3b21kxph7nu74d1sr.pdf)
 
 #### NVIDIA BlueField DPU (NVIDIA)
 
@@ -2769,7 +2851,7 @@ Software:
 
 Use cases: Multi-tenant AI cloud infrastructure, North-south networking and storage, Zero-trust security, AI-native storage platforms, Edge and OT security.
 
-Source: NVIDIA BlueField (https://www.nvidia.com/en-us/networking/products/data-processing-unit/)
+Source: NVIDIA BlueField (https://www.nvidia.com/en-us/networking/products/data-processing-unit/); BlueField-3 DPU datasheet (https://resources.nvidia.com/en-us-accelerated-networking-resource-library/datasheet-nvidia-bluefield)
 
 #### Supermicro Switches & Adapters (Supermicro)
 
@@ -3584,7 +3666,7 @@ Models:
 
 Use cases: HPC clusters, Hyper-converged infrastructure, Content delivery networks, Cloud hosting, Financial services computing.
 
-Source: ASUS RS720QA-E12-RS8U (https://servers.asus.com/products/servers/high-density-servers/RS720QA-E12-RS8U); ASUS RS520QA-E13 case study (https://servers.asus.com/insight/Empowering-Financial-Digital-Transformation-with-ASUS-RS520QA-E13)
+Source: ASUS RS720QA-E12-RS8U (https://servers.asus.com/products/servers/high-density-servers/RS720QA-E12-RS8U); ASUS RS520QA-E13 case study (https://servers.asus.com/insight/Empowering-Financial-Digital-Transformation-with-ASUS-RS520QA-E13); RS720QA-E12 datasheet (https://dlcdnets.asus.com/pub/ASUS/DataSheet_RS720QA-E12_20240410.pdf)
 
 ### Storage
 
@@ -6485,7 +6567,7 @@ Physical:
 
 Use cases: Local agentic AI, Prototyping before cloud or data center deployment, Fine-tuning up to 70B parameters, Inference up to 200B parameters, Data science, Robotics and vision development.
 
-Source: NVIDIA DGX Spark (https://www.nvidia.com/en-us/products/workstations/dgx-spark/)
+Source: NVIDIA DGX Spark (https://www.nvidia.com/en-us/products/workstations/dgx-spark/); DGX Spark datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/es6d60li4v5hybk461p65is6os33c48h.pdf)
 
 #### NVIDIA DGX Station (NVIDIA)
 
@@ -6528,7 +6610,7 @@ I/O & system:
 
 Use cases: Large-model development and fine-tuning, Agentic AI development, Shared team AI compute (MIG), Data science with RAPIDS, Physical AI and simulation, Medical imaging research.
 
-Source: NVIDIA DGX Station (https://www.nvidia.com/en-us/products/workstations/dgx-station/)
+Source: NVIDIA DGX Station (https://www.nvidia.com/en-us/products/workstations/dgx-station/); DGX Station datasheet (https://dam-cdn.nvd.orangelogic.com/AssetLink/a16ol0tori73w6xki8l7eqd08i807m2v.pdf)
 
 #### Supermicro Super AI Station (Supermicro)
 

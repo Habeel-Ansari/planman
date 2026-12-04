@@ -19,7 +19,7 @@ window.PRODUCT_DETAILS = {
     /* ================================================================ NVIDIA */
 
     'nvidia-vera-rubin-nvl72': {
-        sources: [['NVIDIA Vera Rubin NVL72', 'https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/']],
+        sources: [['NVIDIA Vera Rubin NVL72', 'https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/'], ['NVIDIA Vera Rubin datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf']],
         overview: [
             "NVIDIA Vera Rubin NVL72 is a rack-scale AI supercomputer that joins 72 Rubin GPUs and 36 Vera CPUs, together with ConnectX-9 SuperNICs and BlueField-4 DPUs, in a single sixth-generation NVLink domain. It is designed for AI factories that train and serve trillion-parameter, mixture-of-experts and long-context reasoning models.",
             "The platform is built on the third-generation NVIDIA MGX NVL72 rack with cable-free modular trays and is supported by more than 80 ecosystem partners, so the same architecture is available as NVIDIA DGX and from server makers such as Supermicro and ASUS."
@@ -66,7 +66,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-dgx-vera-rubin-nvl72': {
-        sources: [['NVIDIA DGX Vera Rubin NVL72', 'https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/']],
+        sources: [['NVIDIA DGX Vera Rubin NVL72', 'https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/'], ['DGX Vera Rubin NVL72 datasheet', 'https://resources.nvidia.com/en-us-dgx-systems/dgx-vera-rubin-nvl72-datasheet']],
         overview: [
             "NVIDIA DGX Vera Rubin NVL72 is the turnkey, NVIDIA-built implementation of the Vera Rubin NVL72 platform: 72 Rubin GPUs and 36 Vera CPUs delivered as a complete, ready-to-deploy rack for training and long-context inference at scale.",
             "It is the building block of NVIDIA DGX SuperPOD and ships with NVIDIA Mission Control, NVIDIA AI Enterprise and DGX OS, backed by three years of enterprise business-standard support for hardware and software."
@@ -106,7 +106,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-gb300-nvl72': {
-        sources: [['NVIDIA GB300 NVL72', 'https://www.nvidia.com/en-us/data-center/gb300-nvl72/']],
+        sources: [['NVIDIA GB300 NVL72', 'https://www.nvidia.com/en-us/data-center/gb300-nvl72/'], ['NVIDIA Blackwell Ultra datasheet', 'https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet']],
         overview: [
             "NVIDIA GB300 NVL72 is a fully liquid-cooled, rack-scale system that connects 72 Blackwell Ultra GPUs and 36 Arm-based Grace CPUs in one NVLink domain. It is optimised for AI reasoning and test-time scaling, where models spend more compute per answer.",
             "Blackwell Ultra adds more HBM3e memory and faster attention-layer processing than Blackwell, while ConnectX-8 SuperNICs give every GPU 800 Gb/s of RDMA networking on Quantum-X800 InfiniBand or Spectrum-X Ethernet."
@@ -148,7 +148,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-gb200-nvl72': {
-        sources: [['NVIDIA GB200 NVL72', 'https://www.nvidia.com/en-us/data-center/gb200-nvl72/']],
+        sources: [['NVIDIA GB200 NVL72', 'https://www.nvidia.com/en-us/data-center/gb200-nvl72/'], ['NVIDIA Blackwell datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/y441155802qub41q118b2852i557jem5.pdf']],
         overview: [
             "NVIDIA GB200 NVL72 is a liquid-cooled rack that connects 36 Grace CPUs and 72 Blackwell GPUs so they behave like a single, massive GPU. NVIDIA rates it at up to 30x faster real-time inference for trillion-parameter LLMs than the previous generation.",
             "Each GB200 Grace Blackwell Superchip pairs one Grace CPU with two Blackwell GPUs over NVLink-C2C, and fifth-generation NVLink ties all 72 GPUs together at 130 TB/s for training, inference, HPC and data processing."
@@ -190,7 +190,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-hgx-rubin-nvl8': {
-        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/']],
+        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/'], ['NVIDIA Vera Rubin datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf']],
         overview: [
             "NVIDIA HGX Rubin NVL8 is an eight-GPU baseboard that links Rubin GPUs with sixth-generation NVLink. Server makers build it into their own systems, so you can choose the chassis, cooling and CPU platform that fits your data center.",
             "NVIDIA rates HGX Rubin NVL8 at 10x the token throughput of HGX B200, and at matching training performance with 4x fewer GPUs. It is offered with x86 host CPUs (HGX Rubin NVL8) or with an NVIDIA Vera CPU (HGX Vera Rubin NVL8)."
@@ -272,7 +272,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-hgx-b300': {
-        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/']],
+        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/'], ['NVIDIA Blackwell Ultra datasheet', 'https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-ultra-datasheet']],
         overview: [
             "NVIDIA HGX B300 is an eight-GPU Blackwell Ultra baseboard connected by fifth-generation NVLink. It is the GPU engine inside air- and liquid-cooled servers from Supermicro, ASUS and other NVIDIA partners.",
             "Compared with HGX B200 it doubles attention-layer performance and network bandwidth and raises GPU memory, making it the mainstream choice for AI reasoning, inference and training in 2026."
@@ -310,7 +310,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-hgx-b200': {
-        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/']],
+        sources: [['NVIDIA HGX platform', 'https://www.nvidia.com/en-us/data-center/hgx/'], ['NVIDIA Blackwell datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/y441155802qub41q118b2852i557jem5.pdf']],
         overview: [
             "NVIDIA HGX B200 is the eight-GPU Blackwell baseboard that set the baseline for Blackwell-generation AI servers. Fifth-generation NVLink connects the GPUs at 1.8 TB/s each, with 1.4 TB of HBM3e across the board.",
             "Its strong FP64 performance makes it a balanced platform for organisations that run both AI training and inference and traditional HPC simulation on the same cluster."
@@ -347,7 +347,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-rtx-pro-6000-server': {
-        sources: [['NVIDIA RTX PRO 6000 Blackwell Server Edition', 'https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/']],
+        sources: [['NVIDIA RTX PRO 6000 Blackwell Server Edition', 'https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/'], ['RTX PRO 6000 Blackwell Server Edition datasheet', 'https://resources.nvidia.com/en-us-rtx-pro-6000']],
         overview: [
             "The NVIDIA RTX PRO 6000 Blackwell Server Edition is a universal data center GPU that combines Blackwell AI performance with professional graphics, ray tracing and video. Its 96 GB of GDDR7 memory handles large models, 3D scenes and datasets.",
             "It is the GPU behind NVIDIA RTX PRO Servers, an enterprise AI factory platform that runs agentic AI, physical AI, simulation, rendering and virtual workstations on standard air-cooled servers."
@@ -389,7 +389,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-rtx-pro-4500-server': {
-        sources: [['NVIDIA RTX PRO 4500 Blackwell Server Edition', 'https://www.nvidia.com/en-us/data-center/rtx-pro-4500-blackwell-server-edition/']],
+        sources: [['NVIDIA RTX PRO 4500 Blackwell Server Edition', 'https://www.nvidia.com/en-us/data-center/rtx-pro-4500-blackwell-server-edition/'], ['RTX PRO 4500 Blackwell Server Edition datasheet', 'https://resources.nvidia.com/en-us-rtx-pro-6000/data-center-datasheet-rtx-pro-4500']],
         overview: [
             "The NVIDIA RTX PRO 4500 Blackwell Server Edition is an energy-efficient, single-slot 165 W GPU that brings Blackwell capabilities to mainstream servers. It accelerates AI inference, data science, video and visual computing without special power or cooling.",
             "With 32 GB of GDDR7, MIG support and NVIDIA vGPU, it is a practical choice for dense inference, virtual workstations and edge deployments."
@@ -434,7 +434,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-h200-nvl': {
-        sources: [['NVIDIA H200', 'https://www.nvidia.com/en-us/data-center/h200/']],
+        sources: [['NVIDIA H200', 'https://www.nvidia.com/en-us/data-center/h200/'], ['NVIDIA H200 datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/5o2qgy5d2835ve2pm11i62kv8mphqta8.pdf']],
         overview: [
             "NVIDIA H200 NVL is the air-cooled, dual-slot PCIe version of the Hopper H200 GPU. It pairs 141 GB of HBM3e with 4.8 TB/s of bandwidth, giving up to 1.7x faster LLM inference and 1.3x faster HPC than H100 NVL.",
             "Up to four GPUs can be linked with NVLink bridges at 900 GB/s, and a five-year NVIDIA AI Enterprise subscription is included, making it a strong fit for enterprise racks with standard air cooling."
@@ -476,7 +476,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-l40s': {
-        sources: [['NVIDIA L40S', 'https://www.nvidia.com/en-us/data-center/l40s/']],
+        sources: [['NVIDIA L40S', 'https://www.nvidia.com/en-us/data-center/l40s/'], ['NVIDIA L40S datasheet', 'https://resources.nvidia.com/en-us-l40s/l40s-datasheet-28413']],
         overview: [
             "The NVIDIA L40S is a universal Ada Lovelace data center GPU that combines AI compute with graphics and media acceleration. NVIDIA rates it at up to 5x the inference performance of the previous-generation A40.",
             "Designed for 24/7 enterprise operation with passive cooling, secure boot and NEBS Level 3 readiness, it is widely deployed for generative AI, rendering and NVIDIA Omniverse."
@@ -521,7 +521,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-quantum-x800': {
-        sources: [['NVIDIA Quantum-X800 InfiniBand', 'https://www.nvidia.com/en-us/networking/products/infiniband/quantum-x800/']],
+        sources: [['NVIDIA Quantum-X800 InfiniBand', 'https://www.nvidia.com/en-us/networking/products/infiniband/quantum-x800/'], ['Quantum-X800 InfiniBand switches datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/35m40gksfm2l23257j071cjd655b37w0.pdf']],
         overview: [
             "NVIDIA Quantum-X800 is the first end-to-end 800 Gb/s networking platform, purpose-built for trillion-parameter AI. It combines Quantum-X800 InfiniBand switches, ConnectX SuperNICs and LinkX cables and transceivers.",
             "Hardware in-network computing with SHARP v4, adaptive routing and telemetry-based congestion control keep large training jobs running at full speed across thousands of GPUs."
@@ -551,7 +551,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-spectrum-x': {
-        sources: [['NVIDIA Spectrum-X Ethernet', 'https://www.nvidia.com/en-us/networking/spectrumx/']],
+        sources: [['NVIDIA Spectrum-X Ethernet', 'https://www.nvidia.com/en-us/networking/spectrumx/'], ['Spectrum-X Ethernet datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/4l41eu3ki320p365ls50g3qo0v5x56il.pdf']],
         overview: [
             "NVIDIA Spectrum-X is an end-to-end Ethernet platform built for multi-tenant generative AI factories. Spectrum-X switches and SuperNICs work together to deliver the bandwidth, low latency and performance isolation that AI needs on standards-based Ethernet.",
             "Spectrum-XGS extends the same fabric across data centers, so geographically distributed sites can operate as one large AI factory."
@@ -581,7 +581,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-connectx-8': {
-        sources: [['NVIDIA SuperNICs', 'https://www.nvidia.com/en-us/networking/products/ethernet/supernic/'], ['ConnectX-8 SuperNIC user manual', 'https://docs.nvidia.com/networking/display/connectx8supernic']],
+        sources: [['NVIDIA SuperNICs', 'https://www.nvidia.com/en-us/networking/products/ethernet/supernic/'], ['ConnectX-8 SuperNIC user manual', 'https://docs.nvidia.com/networking/display/connectx8supernic'], ['ConnectX-8 SuperNIC datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/335j4q8w18mbs6q3b21kxph7nu74d1sr.pdf']],
         overview: [
             "The NVIDIA ConnectX-8 SuperNIC delivers up to 800 Gb/s of network bandwidth per adapter for GPU-to-GPU communication in large AI clusters. It supports both InfiniBand (XDR) and Ethernet, and is the standard compute-fabric NIC in Blackwell Ultra systems.",
             "A PCIe Gen6 host interface with up to 48 lanes and an integrated PCIe switch let one ConnectX-8 serve GPUs, CPUs and storage without extra switch chips."
@@ -609,7 +609,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-bluefield': {
-        sources: [['NVIDIA BlueField', 'https://www.nvidia.com/en-us/networking/products/data-processing-unit/']],
+        sources: [['NVIDIA BlueField', 'https://www.nvidia.com/en-us/networking/products/data-processing-unit/'], ['BlueField-3 DPU datasheet', 'https://resources.nvidia.com/en-us-accelerated-networking-resource-library/datasheet-nvidia-bluefield']],
         overview: [
             "NVIDIA BlueField data processing units combine Arm compute with high-speed networking to offload networking, storage and security from host CPUs. They run software-defined infrastructure services through NVIDIA DOCA.",
             "BlueField-3 delivers 400 Gb/s and is widely deployed today; BlueField-4 doubles that to 800 Gb/s for gigascale AI factories, and a BlueField-4 storage processor powers AI-native storage."
@@ -643,7 +643,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-dgx-spark': {
-        sources: [['NVIDIA DGX Spark', 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/']],
+        sources: [['NVIDIA DGX Spark', 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/'], ['DGX Spark datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/es6d60li4v5hybk461p65is6os33c48h.pdf']],
         overview: [
             "NVIDIA DGX Spark is a compact desktop AI supercomputer built on the GB10 Grace Blackwell Superchip. It gives developers up to 1 petaFLOP of FP4 AI performance and up to 128 GB of unified memory to build and run models and agents locally.",
             "It handles fine-tuning of models up to 70 billion parameters and inference up to 200 billion parameters, ships with the NVIDIA AI software stack, and two to four units can be linked through the built-in ConnectX-7 networking."
@@ -687,7 +687,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'nvidia-dgx-station': {
-        sources: [['NVIDIA DGX Station', 'https://www.nvidia.com/en-us/products/workstations/dgx-station/']],
+        sources: [['NVIDIA DGX Station', 'https://www.nvidia.com/en-us/products/workstations/dgx-station/'], ['DGX Station datasheet', 'https://dam-cdn.nvd.orangelogic.com/AssetLink/a16ol0tori73w6xki8l7eqd08i807m2v.pdf']],
         overview: [
             "NVIDIA DGX Station is a deskside AI supercomputer powered by the GB300 Grace Blackwell Ultra Desktop Superchip. It brings 748 GB of coherent memory and up to 20 petaFLOPS of FP4 AI compute to a single workstation, enough for models up to one trillion parameters.",
             "It runs the same NVIDIA AI software as the data center, supports Multi-Instance GPU so several developers can share it, and includes BMC and Redfish management so IT can run it like a server."
@@ -3047,7 +3047,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-ai-pod': {
         model: 'XA GB721-E2',
-        sources: [['ASUS XA GB721-E2', 'https://servers.asus.com/products/asus-ai-pod/nvidia-grace-blackwell-ultra/XA-GB721-E2'], ['ASUS AI POD with NVIDIA GB300 NVL72', 'https://www.asus.com/event/nvidia-gb300-nvl72/']],
+        sources: [['ASUS XA GB721-E2', 'https://servers.asus.com/products/asus-ai-pod/nvidia-grace-blackwell-ultra/XA-GB721-E2'], ['ASUS AI POD with NVIDIA GB300 NVL72', 'https://www.asus.com/event/nvidia-gb300-nvl72/'], ['XA GB721-E2 (GB300 NVL72) datasheet', 'https://dlcdnet.asus.com/pub/ASUS/server/XA%20GB721-E2/Datasheet/DataSheet_nvidia-gb300-nvl72_XA_GB721-E2_20250904.pdf']],
         overview: [
             "The ASUS AI POD (XA GB721-E2) is ASUS's full-rack AI supercomputer built on NVIDIA GB300 NVL72, combining 72 Blackwell Ultra GPUs and 36 Grace CPUs in a 48U NVIDIA MGX-compliant rack.",
             "It supports both liquid-to-air and liquid-to-liquid cooling and comes with ASUS software, management and deployment services, targeting enterprise AI, cloud providers, research institutions and national AI clouds."
@@ -3083,7 +3083,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-xa-nb3i-e12': {
         model: 'XA NB3I-E12',
-        sources: [['ASUS XA NB3I-E12', 'https://servers.asus.com/products/servers/gpu-servers/XA-NB3I-E12'], ['XA NB3I-E12 specifications', 'https://servers.asus.com/products/detail/specifications/XA-NB3I-E12']],
+        sources: [['ASUS XA NB3I-E12', 'https://servers.asus.com/products/servers/gpu-servers/XA-NB3I-E12'], ['XA NB3I-E12 specifications', 'https://servers.asus.com/products/detail/specifications/XA-NB3I-E12'], ['XA NB3I-E12 datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/XA%20NB3I-E12/DataSheet/Datasheet_XA_NB3I-E12_NVIDIA_HGX_B300_AC_V1.pdf']],
         overview: [
             "The ASUS XA NB3I-E12 is a 9U server built around the NVIDIA HGX B300 8-GPU board and dual Intel Xeon 6 processors. Eight ConnectX-8 adapters are embedded on the GPU board, giving each GPU an 800 Gb/s XDR InfiniBand link.",
             "A modular design with minimal internal cabling speeds assembly and improves airflow, and 5+5 redundant Titanium power supplies keep it efficient under heavy AI load."
@@ -3129,7 +3129,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc8000a-e13x': {
         model: 'ESC8000A-E13X',
-        sources: [['ASUS ESC8000A-E13X', 'https://servers.asus.com/products/servers/gpu-servers/ESC8000A-E13X'], ['ESC8000A-E13X specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000A-E13X']],
+        sources: [['ASUS ESC8000A-E13X', 'https://servers.asus.com/products/servers/gpu-servers/ESC8000A-E13X'], ['ESC8000A-E13X specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000A-E13X'], ['ESC8000A-E13X datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC8000A-E13X/Datasheet/Datasheet_ESC8000A-E13X_NVIDIA_RTX_PRO_6000_V1.pdf']],
         overview: [
             "The ASUS ESC8000A-E13X is a 4U NVIDIA RTX PRO Server based on dual AMD EPYC 9005 processors. It holds eight RTX PRO 6000 Blackwell Server Edition GPUs connected through ConnectX-8 SuperNICs with eight 400 Gb/s ports.",
             "Built on the NVIDIA MGX architecture with PCIe Gen6 GPU slots and a tool-less design, it is aimed at enterprise AI factories, agentic AI and industrial simulation."
@@ -3171,7 +3171,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc8000-e12p': {
         model: 'ESC8000-E12P',
-        sources: [['ASUS ESC8000-E12P', 'https://servers.asus.com/products/detail/overview/ESC8000-E12P'], ['ESC8000-E12P specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000-E12P']],
+        sources: [['ASUS ESC8000-E12P', 'https://servers.asus.com/products/detail/overview/ESC8000-E12P'], ['ESC8000-E12P specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000-E12P'], ['ESC8000-E12P datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC8000-E12P/DataSheet/Datasheet_ESC8000-E12P_NVIDIA_RTX_PRO_6000_H200_NVL_V1.pdf']],
         overview: [
             "The ASUS ESC8000-E12P is a high-density 4U server with dual Intel Xeon 6 processors and room for eight dual-slot GPUs, active or passive. It is built on the NVIDIA MGX modular architecture.",
             "Broadcom PCIe 5.0 switches give every GPU full x16 bandwidth, and the tool-less chassis can be completely disassembled without tools for fast servicing."
@@ -3213,7 +3213,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc8000a-e13': {
         model: 'ESC8000A-E13',
-        sources: [['ASUS ESC8000A-E13', 'https://servers.asus.com/products/detail/overview/ESC8000A-E13'], ['ESC8000A-E13 specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000A-E13']],
+        sources: [['ASUS ESC8000A-E13', 'https://servers.asus.com/products/detail/overview/ESC8000A-E13'], ['ESC8000A-E13 specifications', 'https://servers.asus.com/products/detail/specifications/ESC8000A-E13'], ['ESC8000A-E13 datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC8000A-E13/Datasheet/ESC8000A-E13_NVIDIA_RTX_PRO_6000_H200_NVL_V2.pdf']],
         overview: [
             "The ASUS ESC8000A-E13 is a 4U GPU server powered by dual AMD EPYC 9005/9004 processors that supports eight dual-slot GPUs, active or passive, with flexible NVLink bridge options.",
             "Direct-connected PCIe 5.0 slots for high-speed NICs and DPUs, up to 3 TB of memory and a fully tool-less design make it a versatile platform for AI, HPC and NVIDIA Omniverse."
@@ -3255,7 +3255,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc-a8a-e12u': {
         model: 'ESC A8A-E12U',
-        sources: [['ASUS ESC A8A-E12U', 'https://servers.asus.com/products/detail/overview/ESC-A8A-E12U'], ['ESC A8A-E12U specifications', 'https://servers.asus.com/products/detail/specifications/ESC-A8A-E12U']],
+        sources: [['ASUS ESC A8A-E12U', 'https://servers.asus.com/products/detail/overview/ESC-A8A-E12U'], ['ESC A8A-E12U specifications', 'https://servers.asus.com/products/detail/specifications/ESC-A8A-E12U'], ['ESC A8A-E12U datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC%20A8A-E12U/Datasheet/Datasheet_SF_ESC_A8A-E12U_20250221.pdf']],
         overview: [
             "The ASUS ESC A8A-E12U is a 7U dual-socket server with eight AMD Instinct MI325X accelerators and AMD EPYC 9005 processors, built for high-end AI training and large-model inference.",
             "Each MI325X carries 256 GB of HBM3E, and a one-GPU-to-one-NIC topology with AMD Infinity Fabric provides the bandwidth needed for distributed training. It runs the open AMD ROCm software stack."
@@ -3295,7 +3295,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc4000a-e12': {
         model: 'ESC4000A-E12',
-        sources: [['ASUS ESC4000A-E12', 'https://servers.asus.com/products/detail/overview/ESC4000A-E12'], ['ESC4000A-E12 specifications', 'https://servers.asus.com/products/detail/specifications/ESC4000A-E12']],
+        sources: [['ASUS ESC4000A-E12', 'https://servers.asus.com/products/detail/overview/ESC4000A-E12'], ['ESC4000A-E12 specifications', 'https://servers.asus.com/products/detail/specifications/ESC4000A-E12'], ['ESC4000A-E12 datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC4000A-E12/Datasheet/Datasheet_ESC4000A-E12_NVIDIA_PRO_6000MaxQ_V1.pdf']],
         overview: [
             "The ASUS ESC4000A-E12 is a single-socket 2U GPU server with an AMD EPYC 9004/9005 processor and up to four dual-slot GPUs, active or passive.",
             "It supports NVIDIA NVLink Bridge or AMD Infinity Fabric Link, has independent CPU and GPU airflow tunnels, and is an efficient platform for inference, VDI and smaller training jobs."
@@ -3336,7 +3336,7 @@ window.PRODUCT_DETAILS = {
 
     'asus-esc4000-e11': {
         model: 'ESC4000-E11',
-        sources: [['ASUS ESC4000-E11', 'https://servers.asus.com/products/detail/overview/ESC4000-E11'], ['ESC4000-E11 specifications', 'https://servers.asus.com/products/detail/specifications/ESC4000-E11']],
+        sources: [['ASUS ESC4000-E11', 'https://servers.asus.com/products/detail/overview/ESC4000-E11'], ['ESC4000-E11 specifications', 'https://servers.asus.com/products/detail/specifications/ESC4000-E11'], ['ESC4000-E11 datasheet', 'https://dlcdnets.asus.com/pub/ASUS/server/ESC4000-E11/Datasheet/Datasheet_ESC4000-E11_NVIDIA_PRO_6000MaxQ_V1.pdf']],
         overview: [
             "The ASUS ESC4000-E11 is a dual-socket 2U GPU server with 4th or 5th Gen Intel Xeon Scalable processors and support for four dual-slot GPUs, active or passive, with optional NVIDIA NVLink Bridge.",
             "Independent CPU and GPU airflow tunnels, Titanium power and BMC management with Redfish make it a dependable mid-range platform for enterprise AI and HPC."
@@ -3410,7 +3410,7 @@ window.PRODUCT_DETAILS = {
     },
 
     'asus-high-density': {
-        sources: [['ASUS RS720QA-E12-RS8U', 'https://servers.asus.com/products/servers/high-density-servers/RS720QA-E12-RS8U'], ['ASUS RS520QA-E13 case study', 'https://servers.asus.com/insight/Empowering-Financial-Digital-Transformation-with-ASUS-RS520QA-E13']],
+        sources: [['ASUS RS720QA-E12-RS8U', 'https://servers.asus.com/products/servers/high-density-servers/RS720QA-E12-RS8U'], ['ASUS RS520QA-E13 case study', 'https://servers.asus.com/insight/Empowering-Financial-Digital-Transformation-with-ASUS-RS520QA-E13'], ['RS720QA-E12 datasheet', 'https://dlcdnets.asus.com/pub/ASUS/DataSheet_RS720QA-E12_20240410.pdf']],
         overview: [
             "ASUS high-density servers put four independent nodes in a 2U chassis, maximising compute per rack unit for HPC, cloud and hyper-converged clusters.",
             "Current models use AMD EPYC processors, with options for dual-socket nodes and, on the RS520QA-E13, CXL 2.0 memory sharing for data-intensive HPC and AI."
