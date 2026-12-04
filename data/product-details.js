@@ -2906,7 +2906,7 @@ window.PRODUCT_DETAILS = {
 
     "smc-gold-ssg-542b-de1cr90-01-g2": {
         model: "SSG-542B-DE1CR90-01-G2",
-        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"], ["SSG-542B-DE1CR90 datasheet", "https://www.supermicro.com/en/products/system/datasheet/ssg-542b-de1cr90"]],
         overview: [
             "The Supermicro SSG-542B-DE1CR90-01-G2 is a pre-configured Gold Series 4U 2-Node Top-Loading, recommended for high-capacity storage. It ships with 1× Intel Xeon 6736P, 512GB DDR5-6400 and 1.08PB raw storage, 1.92TB flash storage, with 2-port 200GbE networking already installed.",
             "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."
@@ -2933,7 +2933,7 @@ window.PRODUCT_DETAILS = {
     },
     "smc-gold-sys-e300-14ar-01-g2": {
         model: "SYS-E300-14AR-01-G2",
-        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"], ["SYS-E300-14AR datasheet", "https://www.supermicro.com/en/products/system/datasheet/sys-e300-14ar"]],
         overview: [
             "The Supermicro SYS-E300-14AR-01-G2 is a pre-configured Gold Series Compact Edge System, recommended for branch office and edge appliance. It ships with 1× Intel Core Ultra 5 245, 32GB DDR5-5600 and 1× 960GB M.2 NVMe SSD, with 2× 10GbE and 2× 2.5GbE networking already installed.",
             "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."
@@ -2960,7 +2960,7 @@ window.PRODUCT_DETAILS = {
     },
     "smc-gold-ars-e103-jonx-h2-01-g2": {
         model: "ARS-E103-JONX-H2-01-G2",
-        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"]],
+        sources: [['Supermicro Gold Series', "https://www.supermicro.com/en/products/gold-series"], ["ARS-E103-JONX-H2 datasheet", "https://www.supermicro.com/en/products/system/datasheet/ars-e103-jonx-h2"]],
         overview: [
             "The Supermicro ARS-E103-JONX-H2-01-G2 is a pre-configured Gold Series Fanless Edge AI System, recommended for edge ai and computer vision. It ships with NVIDIA Jetson Orin NX, 16GB onboard memory and 256GB M.2 NVMe SSD, with 1× 10GbE and 4× 1GbE networking already installed.",
             "Gold Series systems are Supermicro's best-selling configurations: every component is installed and tested before shipping, so the system arrives ready to rack or mount and power on. Plan Man supplies it in Dubai and across the UAE, with installation and after-sales support."

@@ -687,6 +687,8 @@ for (const page of PAGES) {
     };
     const head = relink(headBlock(page));
 
+    // The vendor's datasheet, when the sources list one; the button under the image links to it
+    const datasheet = (d.sources || []).find(([t, u]) => /datasheet/i.test(t) || /datasheet|\.pdf$/i.test(u));
     const keySpecs = p.specs.slice(0, 4).map(([k, v]) => `<li><span>${e(k)}</span><strong>${e(v)}</strong></li>`).join('');
     // A stocked product's "ready to ship" highlight states its actual stock, not the vendor's general promise
     const stockHighlight = ([icon, h, t]) => stockOf(p) && icon === 'ph-truck'
@@ -721,7 +723,7 @@ ${head}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=5">
+    <link rel="stylesheet" href="../product.css?v=6">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
@@ -752,11 +754,14 @@ ${p.preorder ? `                <p class="pd-preorder"><i class="ph ph-clock-cou
                     <a class="btn btn-ghost" href="${quote(p, '&type=design')}">Talk to a Solutions Architect</a>
                 </div>`}
             </div>
-            <div class="pd-art${p.img ? ' has-photo' : ''}">
-                ${p.img
-                  ? `<img src="../${p.img}" alt="${e(p.imgAlt || p.name)}" width="${p.imgSize[0]}" height="${p.imgSize[1]}" fetchpriority="high">`
-                  : `<img src="../assets/illustrations/${artOf(p)}.svg" alt="${e(ILLUSTRATION_ALT[artOf(p)] || '')}" width="${(svgSize[artOf(p)] || [400])[0]}" height="${(svgSize[artOf(p)] || [, 300])[1]}">`}
-                <i class="ph ${p.icon || 'ph-cube'}" aria-hidden="true"></i>
+            <div class="pd-media">
+                <div class="pd-art${p.img ? ' has-photo' : ''}">
+                    ${p.img
+                      ? `<img src="../${p.img}" alt="${e(p.imgAlt || p.name)}" width="${p.imgSize[0]}" height="${p.imgSize[1]}" fetchpriority="high">`
+                      : `<img src="../assets/illustrations/${artOf(p)}.svg" alt="${e(ILLUSTRATION_ALT[artOf(p)] || '')}" width="${(svgSize[artOf(p)] || [400])[0]}" height="${(svgSize[artOf(p)] || [, 300])[1]}">`}
+                    <i class="ph ${p.icon || 'ph-cube'}" aria-hidden="true"></i>
+                </div>${datasheet ? `
+                <a class="btn btn-ghost pd-datasheet" href="${e(datasheet[1])}" target="_blank" rel="noopener"><i class="ph ph-file-text" aria-hidden="true"></i> View datasheet<span class="visually-hidden"> for the ${e(p.name)} (opens in a new tab)</span></a>` : ''}
             </div>
         </div>
     </header>
@@ -957,7 +962,7 @@ ${relink(headBlock(page))}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=5">
+    <link rel="stylesheet" href="../product.css?v=6">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
