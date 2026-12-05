@@ -20,6 +20,13 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.join(__dirname, '..');
+// Width and height of a .webp file, read from its header
+function webpSize(file) {
+  const b = fs.readFileSync(file); const t = b.toString('ascii', 12, 16);
+  if (t === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+  if (t === 'VP8L') { const n = b.readUInt32LE(21); return [(n & 0x3fff) + 1, ((n >> 14) & 0x3fff) + 1]; }
+  return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+}
 const SITE = 'https://planman.ae';
 const TODAY = new Date().toISOString().slice(0, 10);
 const OG_IMAGE = `${SITE}/assets/og/planman-og.png`;
@@ -709,6 +716,14 @@ for (const page of PAGES) {
 
     // The vendor's datasheet, when the sources list one; the button under the image links to it
     const datasheet = (d.sources || []).find(([t, u]) => /datasheet/i.test(t) || /datasheet|\.pdf$/i.test(u));
+    // Extra official photos (angled, front, rear, top, side) from assets/products/gallery, shown as thumbnails under the main photo
+    const views = { angle: 'Angled view', front: 'Front view', rear: 'Rear view', top: 'Top view', side: 'Side view' };
+    const extra = p.img ? Object.keys(views).map((v) => [v, `assets/products/gallery/${p.id}-${v}.webp`]).filter(([, f]) => fs.existsSync(path.join(ROOT, f))) : [];
+    const thumbOf = (img) => fs.existsSync(path.join(ROOT, img.replace(/\.webp$/, '-400.webp'))) ? img.replace(/\.webp$/, '-400.webp') : img;
+    const gallery = extra.length ? [
+      { src: p.img, thumb: thumbOf(p.img), w: p.imgSize[0], h: p.imgSize[1], label: 'Product photo', sheet: false },
+      ...extra.map(([v, f]) => { const [w, h] = webpSize(path.join(ROOT, f)); return { src: f, thumb: f.replace(/\.webp$/, '-thumb.webp'), w, h, label: views[v], sheet: true }; }),
+    ] : null;
     const keySpecs = p.specs.slice(0, 4).map(([k, v]) => `<li><span>${e(k)}</span><strong>${e(v)}</strong></li>`).join('');
     // A stocked product's "ready to ship" highlight states its actual stock, not the vendor's general promise
     const stockHighlight = ([icon, h, t]) => stockOf(p) && icon === 'ph-truck'
@@ -743,7 +758,7 @@ ${head}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=6">
+    <link rel="stylesheet" href="../product.css?v=7">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>
@@ -775,12 +790,15 @@ ${p.preorder ? `                <p class="pd-preorder"><i class="ph ph-clock-cou
                 </div>`}
             </div>
             <div class="pd-media">
-                <div class="pd-art${p.img ? ' has-photo' : ''}">
+                <div class="pd-art${p.img ? ' has-photo' : ''}"${gallery ? ' data-gallery-stage' : ''}>
                     ${p.img
                       ? `<img src="../${p.img}" alt="${e(p.imgAlt || p.name)}" width="${p.imgSize[0]}" height="${p.imgSize[1]}" fetchpriority="high">`
                       : `<img src="../assets/illustrations/${artOf(p)}.svg" alt="${e(ILLUSTRATION_ALT[artOf(p)] || '')}" width="${(svgSize[artOf(p)] || [400])[0]}" height="${(svgSize[artOf(p)] || [, 300])[1]}">`}
                     <i class="ph ${p.icon || 'ph-cube'}" aria-hidden="true"></i>
-                </div>${datasheet ? `
+                </div>${gallery ? `
+                <ul class="pd-thumbs" aria-label="Product photos">${gallery.map((g, i) => `
+                    <li><a class="pd-thumb${g.sheet ? ' is-sheet' : ''}" href="../${g.src}" data-gallery-src="../${g.src}" data-w="${g.w}" data-h="${g.h}" data-sheet="${g.sheet ? 1 : 0}" data-alt="${e(p.name + ' – ' + g.label.toLowerCase())}"${i === 0 ? ' aria-current="true"' : ''}><img src="../${g.thumb}" alt="${e(g.label)}" loading="lazy" decoding="async"></a></li>`).join('')}
+                </ul>` : ''}${datasheet ? `
                 <a class="btn btn-ghost pd-datasheet" href="${e(datasheet[1])}" target="_blank" rel="noopener"><i class="ph ph-file-text" aria-hidden="true"></i> View datasheet<span class="visually-hidden"> for the ${e(p.name)} (opens in a new tab)</span></a>` : ''}
             </div>
         </div>
@@ -982,7 +1000,7 @@ ${relink(headBlock(page))}
     <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{t=localStorage.getItem('pm-theme')||t}catch(e){}d.setAttribute('data-theme',t)})()</script>
     <link rel="stylesheet" href="../styles.css?v=${ver('styles.css')}">
     <link rel="stylesheet" href="../apple.css?v=${ver('apple.css')}">
-    <link rel="stylesheet" href="../product.css?v=6">
+    <link rel="stylesheet" href="../product.css?v=7">
     <link rel="stylesheet" href="../shop.css?v=${SHOP_CSS_VERSION}">
 </head>
 <body>

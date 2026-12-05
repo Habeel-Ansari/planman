@@ -434,3 +434,49 @@ window.PMOrder = (function () {
     window.addEventListener('resize', update);
     update();
 })();
+
+// Product page photo gallery: thumbnails swap the main photo; swipe or arrow keys move between photos
+document.querySelectorAll('[data-gallery-stage]').forEach((stage) => {
+    const img = stage.querySelector('img');
+    const thumbs = [...stage.closest('.pd-media').querySelectorAll('[data-gallery-src]')];
+    if (!img || thumbs.length < 2) return;
+    let cur = 0;
+    const show = (i) => {
+        i = (i + thumbs.length) % thumbs.length;
+        if (i === cur) return;
+        const t = thumbs[i];
+        const swap = () => {
+            img.src = t.dataset.gallerySrc;
+            img.width = +t.dataset.w; img.height = +t.dataset.h;
+            img.alt = t.dataset.alt;
+            stage.classList.toggle('is-sheet', t.dataset.sheet === '1');
+        };
+        thumbs[cur].removeAttribute('aria-current');
+        t.setAttribute('aria-current', 'true');
+        t.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduceMotion ? 'auto' : 'smooth' });
+        cur = i;
+        if (reduceMotion) { swap(); return; }
+        stage.classList.add('is-swapping');
+        const pre = new Image();
+        pre.src = t.dataset.gallerySrc;
+        const done = () => { swap(); requestAnimationFrame(() => stage.classList.remove('is-swapping')); };
+        setTimeout(() => (pre.decode ? pre.decode().then(done, done) : done()), 180);
+    };
+    thumbs.forEach((t, i) => {
+        t.addEventListener('click', (e) => { e.preventDefault(); show(i); });
+        t.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            e.preventDefault();
+            show(cur + (e.key === 'ArrowRight' ? 1 : -1));
+            thumbs[cur].focus();
+        });
+    });
+    let x0 = null;
+    stage.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') x0 = e.clientX; });
+    stage.addEventListener('pointerup', (e) => {
+        if (x0 === null) return;
+        const dx = e.clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+    });
+    stage.addEventListener('pointercancel', () => { x0 = null; });
+});
