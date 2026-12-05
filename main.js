@@ -369,6 +369,20 @@ window.PMOrder = (function () {
             input.value = clamp(Number(input.value) + Number(step.dataset.qtyStep));
             return;
         }
+        // "Order now" on a product page: put the chosen quantity in the order (once) and open the order page
+        const now = e.target.closest('[data-order-now]');
+        if (now) {
+            const box = document.querySelector('#order [data-order-id]');
+            if (!box) return;
+            e.preventDefault();
+            const input = box.querySelector('.qty-input');
+            const qty = clamp(input ? input.value : 1);
+            const item = { id: box.dataset.orderId, name: box.dataset.orderName, stock: box.dataset.orderStock, url: box.dataset.orderUrl };
+            const found = read().find((i) => i.id === item.id);
+            if (!found) add(item, qty); else if (qty > 1) setQty(item.id, qty);
+            location.href = orderUrl;
+            return;
+        }
         const btn = e.target.closest('[data-order-add]');
         if (!btn) return;
         const box = btn.closest('[data-order-id]');
