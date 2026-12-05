@@ -185,7 +185,7 @@ const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-
 const shopCss = (html, prefix = '') => html.replace(/\s*<link rel="stylesheet" href="(?:\.\.\/)?shop\.css[^"]*">/, '')
   .replace(/(<link rel="stylesheet" href="(?:\.\.\/)?apple\.css[^"]*">)/, `$1\n    <link rel="stylesheet" href="${prefix}shop.css?v=${SHOP_CSS_VERSION}">`);
 // Bump when shop.css (stock badges, quantity picker, order page) changes; every page links it with this version
-const SHOP_CSS_VERSION = 4;
+const SHOP_CSS_VERSION = 5;
 const cardClass = (p) => `product-card${stockOf(p) === 'ready' ? ' is-ready' : ''}`;
 // In-stock products first, keeping the catalog's order otherwise
 const readyFirst = (list) => [...list.filter((p) => stockOf(p) === 'ready'), ...list.filter((p) => stockOf(p) !== 'ready')];
@@ -801,7 +801,7 @@ ${d.banner ? `    <section class="pd-banner">
                 <li><a href="#use-cases">Use cases</a></li>
                 <li><a href="#related">Related</a></li>
             </ul>
-            ${stockOf(p) ? `<a class="btn btn-primary btn-sm" href="#order">${ready ? 'Order now' : 'Pre-order'}</a>` : `<a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`}
+            ${stockOf(p) ? `<a class="btn btn-primary btn-sm" href="#order" data-order-now>${ready ? 'Order now' : 'Pre-order'}</a>` : `<a class="btn btn-primary btn-sm" href="${quote(p)}">${p.preorder ? 'Pre-book' : 'Request Quote'}</a>`}
         </div>
     </nav>
 
@@ -884,7 +884,7 @@ ${d.specNote ? `            <p class="pd-note">${e(d.specNote)}</p>\n` : ''}    
                 <h2 class="h2">${stockOf(p) ? (ready ? 'In Stock, Ready to Order' : 'Pre-order Yours') : p.preorder ? 'Pre-book Yours' : 'Get a Quote'}</h2>
                 <p class="lead">${stockOf(p) ? (ready ? `The ${e(p.name)} is in stock and ships in about 2 weeks. Add it to your order with the quantity you need and send it to us; we confirm price, delivery and payment by email.` : `Pre-order the ${e(p.name)} with the quantity you need. We confirm the lead time, price and delivery by email.`) : p.preorder ? `Pre-booking for the ${e(p.name)} is open. Reserve yours now and we will allocate units from the first shipments to the UAE in booking order, then confirm the configuration, pricing and delivery date.` : `Tell us your workload and timeline for the ${e(p.name)}. We reply within one business day with a configuration, pricing and lead time.`}</p>
             </div>
-            ${stockOf(p) ? `<a href="#order" class="btn btn-primary">${ready ? 'Order now' : 'Pre-order now'} <i class="ph ph-arrow-up"></i></a>` : `<a href="${quote(p)}" class="btn btn-primary">${cta(p)} <i class="ph ph-arrow-right"></i></a>`}
+            ${stockOf(p) ? `<a href="#order" class="btn btn-primary" data-order-now>${ready ? 'Order now' : 'Pre-order now'} <i class="ph ph-arrow-right"></i></a>` : `<a href="${quote(p)}" class="btn btn-primary">${cta(p)} <i class="ph ph-arrow-right"></i></a>`}
         </div>
     </section>
     </main>

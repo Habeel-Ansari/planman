@@ -34,6 +34,8 @@ html[data-theme="dark"] {
 /* ---------- Quantity picker + Add to order ---------- */
 .order-add { display: flex; gap: 8px; width: 100%; align-items: stretch; }
 .product-actions .order-add .btn { flex: 1; }
+/* Cards are one big link to the product page: keep the quantity picker and Add button above it so they work */
+.product-actions .order-add { position: relative; z-index: 2; }
 .order-add .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
 .qty { display: inline-flex; align-items: stretch; flex: none; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--bg); overflow: hidden; }
 .qty-btn { width: 34px; min-height: 36px; border: 0; background: transparent; color: var(--text); font-size: 18px; line-height: 1; cursor: pointer; }
