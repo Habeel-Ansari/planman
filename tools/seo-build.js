@@ -716,13 +716,15 @@ for (const page of PAGES) {
 
     // The vendor's datasheet, when the sources list one; the button under the image links to it
     const datasheet = (d.sources || []).find(([t, u]) => /datasheet/i.test(t) || /datasheet|\.pdf$/i.test(u));
-    // Extra official photos (angled, front, rear, top, side) from assets/products/gallery, shown as thumbnails under the main photo
+    // Extra official photos from assets/products/gallery, shown as thumbnails under the main photo:
+    // named views (<id>-angle.webp …, Supermicro's shots on white) and numbered cut-outs (<id>-v1.webp …, ASUS)
     const views = { angle: 'Angled view', front: 'Front view', rear: 'Rear view', top: 'Top view', side: 'Side view' };
+    for (let n = 1; n <= 9; n++) views['v' + n] = `Photo ${n + 1}`;
     const extra = p.img ? Object.keys(views).map((v) => [v, `assets/products/gallery/${p.id}-${v}.webp`]).filter(([, f]) => fs.existsSync(path.join(ROOT, f))) : [];
     const thumbOf = (img) => fs.existsSync(path.join(ROOT, img.replace(/\.webp$/, '-400.webp'))) ? img.replace(/\.webp$/, '-400.webp') : img;
     const gallery = extra.length ? [
       { src: p.img, thumb: thumbOf(p.img), w: p.imgSize[0], h: p.imgSize[1], label: 'Product photo', sheet: false },
-      ...extra.map(([v, f]) => { const [w, h] = webpSize(path.join(ROOT, f)); return { src: f, thumb: f.replace(/\.webp$/, '-thumb.webp'), w, h, label: views[v], sheet: true }; }),
+      ...extra.map(([v, f]) => { const [w, h] = webpSize(path.join(ROOT, f)); return { src: f, thumb: f.replace(/\.webp$/, '-thumb.webp'), w, h, label: views[v], sheet: !/^v\d$/.test(v) }; }),
     ] : null;
     const keySpecs = p.specs.slice(0, 4).map(([k, v]) => `<li><span>${e(k)}</span><strong>${e(v)}</strong></li>`).join('');
     // A stocked product's "ready to ship" highlight states its actual stock, not the vendor's general promise
