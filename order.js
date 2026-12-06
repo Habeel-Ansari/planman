@@ -64,7 +64,7 @@ const ORDER_MIN_SECONDS = 4;
                 <div class="order-line-body">
                     <a class="order-line-name" href="${esc(i.url || '#')}">${esc(i.name)}</a>
                     ${specs ? `<p class="order-line-specs">${esc(specs)}</p>` : ''}
-                    ${s ? `<p class="stock-note stock-${esc(i.stock)}"><i class="ph ${i.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc(s.note)}</p>` : ''}
+                    ${s ? `<p class="stock-note stock-${esc(i.stock)}"><i class="ph ${i.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc((i.product && i.product.gtc && s.gtcNote) || s.note)}</p>` : ''}
                 </div>
                 <div class="order-line-qty">
                     <div class="qty" role="group" aria-label="Quantity of ${esc(i.name)}">
@@ -146,7 +146,7 @@ const ORDER_MIN_SECONDS = 4;
     }
 
     function orderText(list, ref, d) {
-        const row = (i) => `${i.qty} × ${i.name} (${i.stock === 'ready' ? 'in stock, ships in about 2 weeks' : 'pre-order'})`;
+        const row = (i) => `${i.qty} × ${i.name} (${i.stock === 'ready' ? 'in stock' : 'pre-order'}${i.product && i.product.gtc ? ', ships after GTC approval' : i.stock === 'ready' ? ', ships in about 2 weeks' : ''})`;
         const out = [`Order reference: ${ref}`, '', 'Products:', ...list.map((i) => `- ${row(i)}`), '',
             `Total units: ${list.reduce((n, i) => n + i.qty, 0)}`, `Deliver to: ${d.emirate}`];
         if (d.po) out.push(`Customer reference / PO: ${d.po}`);

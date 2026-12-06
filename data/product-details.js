@@ -1739,7 +1739,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "1× 960GB U.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "2× NVIDIA ConnectX-7 VPI dual 200G QSFP56; 1× quad 1GbE RJ45"],
             ["ph-lightning", "Power", "2× 860W Platinum Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-package", "Pre-configured", "Pre-configured and pre-tested; lead time confirmed with your order."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -1855,7 +1855,7 @@ window.PRODUCT_DETAILS = {
             ["ph-memory", "Memory", "128GB DDR5-6400 per node"],
             ["ph-hard-drives", "Storage", "1× 1.92TB M.2 NVMe SSD per node"],
             ["ph-plugs-connected", "Networking", "Up to 4× 25G Ethernet switches on the enclosure"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-package", "Pre-configured", "Pre-configured and pre-tested; lead time confirmed with your order."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2223,7 +2223,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "8-port 800G IB or 16-port 400GbE"],
             ["ph-lightning", "Power", "Redundant 6600W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2281,7 +2281,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "1× NVIDIA BlueField-3 B3220; 8-port 800G IB or 16-port 400GbE"],
             ["ph-lightning", "Power", "Redundant 6600W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2340,7 +2340,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "8× 7.6TB E1.S NVMe SSD; 2× 1.9TB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "8-port 800GbE/XDR800; 2× 2-port 200GbE/NDR200"],
             ["ph-lightning", "Power", "Redundant 6600W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2400,7 +2400,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "2× 3.84TB E1.S SSD; 1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "1× dual 10GbE RJ45"],
             ["ph-lightning", "Power", "2× 2700W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2462,7 +2462,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "2× 3.84TB NVMe SSD; 1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "1× dual 10GbE RJ45"],
             ["ph-lightning", "Power", "4× 3200W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2523,7 +2523,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "2× 3.84TB NVMe SSD; 1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "2× 1-port 400GbE/400G NDR; 1× 2-port 200GbE/NDR200; 1× 2-port 10GbE RJ45"],
             ["ph-lightning", "Power", "4× 3200W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2586,7 +2586,7 @@ window.PRODUCT_DETAILS = {
             ["ph-hard-drives", "Storage", "1× 960GB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "1× dual 10GbE RJ45"],
             ["ph-lightning", "Power", "6× 2700W Titanium Level"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2645,7 +2645,7 @@ window.PRODUCT_DETAILS = {
             ["ph-memory", "Memory", "748 GB of Coherent Memory"],
             ["ph-hard-drives", "Storage", "2× 960GB M.2 NVMe SSD; 2× 1.92TB M.2 NVMe SSD"],
             ["ph-plugs-connected", "Networking", "NVIDIA ConnectX-8 SuperNIC"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-shield-check", "Ships after GTC approval", "Pre-configured and pre-tested; ships once GTC (export) approval is received."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
@@ -2999,7 +2999,7 @@ window.PRODUCT_DETAILS = {
             ["ph-plugs-connected", "Networking", "1× dual 1GbE; 1× dedicated IPMI"],
             ["ph-lightning", "Power", "1× 500W Platinum Level"],
             ["ph-shield-check", "Warranty", "System Warranty includes three years of labor, three years of parts, and one year cross-ship"],
-            ["ph-truck", "Ready to ship", "Pre-configured and pre-tested; in most cases ships from Supermicro within a few days."]
+            ["ph-package", "Pre-configured", "Pre-configured and pre-tested; lead time confirmed with your order."]
         ],
         specs: [
             ["Gold Series configuration (as shipped)", [
