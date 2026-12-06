@@ -23,13 +23,14 @@
  *   stock    optional 'ready' (in stock, ships in about 2 weeks: highlighted, listed first, on the home page banner) or
  *            'order' (none in stock, pre-order). Products with a stock value can be added to an order (order.html).
  *            Gold Series stock comes from the supplier's weekly stock sheet; see STOCK_STATUS below.
+ *   gtc      optional true when the product ships only after GTC (export) approval, e.g. all Gold Series AI servers
  */
 
 // Stock status labels. Update `updated` with each weekly stock sheet.
 window.STOCK_STATUS = {
     updated: '2026-12-03',
-    ready: { badge: 'Ready to ship', note: 'In stock · ships in about 2 weeks' },
-    order: { badge: 'Pre-order', note: 'Pre-order · lead time confirmed with your order' }
+    ready: { badge: 'Ready to ship', note: 'In stock · ships in about 2 weeks', gtcNote: 'In stock · ships after GTC approval' },
+    order: { badge: 'Pre-order', note: 'Pre-order · lead time confirmed with your order', gtcNote: 'Pre-order · ships after GTC approval' }
 };
 
 window.BRANDS = {
@@ -767,7 +768,7 @@ window.PRODUCTS = [
         ]
     },
     {
-        id: "smc-gold-sys-822gs-nb3rt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-822gs-nb3rt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-822gs-nb3rt-01-g2.webp', imgSize: [700, 507],
         name: "Supermicro 8U 8-GPU System SYS-822GS-NB3RT-01-G2",
         summary: "Made-to-order Gold Series 8U 8-GPU System (Large-Scale AI Inference Serving) with 2× Intel Xeon 6768P, NVIDIA HGX B300 8-GPU, 2TB DDR5-6400 and 960GB flash storage.",
@@ -777,11 +778,11 @@ window.PRODUCTS = [
             ["Memory", "2TB DDR5-6400"],
             ["Networking", "8-port 800G IB or 16-port 400GbE"],
             ["Form factor", "8U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-sys-822gs-nb3rt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-822gs-nb3rt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-822gs-nb3rt-02-g2.webp', imgSize: [500, 364],
         name: "Supermicro 8U 8-GPU System SYS-822GS-NB3RT-02-G2",
         summary: "Made-to-order Gold Series 8U 8-GPU System (Large-Scale AI Inference Serving) with 2× Intel Xeon 6776P, NVIDIA HGX B300 8-GPU, 2TB DDR5-6400 and 960GB flash storage.",
@@ -791,11 +792,11 @@ window.PRODUCTS = [
             ["Memory", "2TB DDR5-6400"],
             ["Networking", "8-port 800G IB or 16-port 400GbE"],
             ["Form factor", "8U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-as-8126gs-nb3rt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-as-8126gs-nb3rt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-as-8126gs-nb3rt-01-g2.webp', imgSize: [700, 512],
         name: "Supermicro 8U 8-GPU System AS -8126GS-NB3RT-01-G2",
         summary: "Made-to-order Gold Series 8U 8-GPU System (Large-Scale AI Inference Serving) with 2× AMD EPYC 9575F, NVIDIA HGX B300 8-GPU, 3TB DDR5-6400 and 65.28TB flash storage.",
@@ -805,11 +806,11 @@ window.PRODUCTS = [
             ["Memory", "3TB DDR5-6400"],
             ["Networking", "8-port 800G IB or 16-port 400GbE"],
             ["Form factor", "8U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-sys-212gb-fnr-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-212gb-fnr-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-212gb-fnr-01-g2.webp', imgSize: [688, 137],
         name: "Supermicro 2U 2-GPU System SYS-212GB-FNR-01-G2",
         summary: "Made-to-order Gold Series 2U 2-GPU System (SaaS - Agent Flow AI Inference) with 1× Intel Xeon 6731P, 2× NVIDIA RTX PRO 6000 Blackwell Server Edition, 512GB DDR5-6400 and 8.64TB flash storage.",
@@ -819,11 +820,11 @@ window.PRODUCTS = [
             ["Memory", "512GB DDR5-6400"],
             ["Networking", "10GbE"],
             ["Form factor", "2U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-sys-422ga-nrt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-422ga-nrt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-422ga-nrt-01-g2.webp', imgSize: [503, 225],
         name: "Supermicro 4U 4-GPU System SYS-422GA-NRT-01-G2",
         summary: "Made-to-order Gold Series 4U 4-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6960P, 4× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1TB DDR5-6400 and 8.64TB flash storage.",
@@ -833,11 +834,11 @@ window.PRODUCTS = [
             ["Memory", "1TB DDR5-6400"],
             ["Networking", "10GbE"],
             ["Form factor", "4U Rackmount"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-sys-422ga-nrt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'ready', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-sys-422ga-nrt-02-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'ready', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-sys-422ga-nrt-02-g2.webp', imgSize: [500, 216],
         name: "Supermicro 4U 8-GPU System SYS-422GA-NRT-02-G2",
         summary: "In-stock Gold Series 4U 8-GPU System (PaaS - Agent Flow AI Inference) with 2× Intel Xeon 6962P, 8× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 8.64TB flash storage.",
@@ -847,11 +848,11 @@ window.PRODUCTS = [
             ["Memory", "1.5TB DDR5-6400"],
             ["Networking", "2-port 400GbE & 2-port 200GbE"],
             ["Form factor", "4U Rackmount"],
-            ["Availability", "In stock, ships in about 2 weeks"]
+            ["Availability", "In stock, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-as-5126gs-tnrt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'ready', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
+        id: "smc-gold-as-5126gs-tnrt-01-g2", brand: 'supermicro', cat: "gpu-servers", series: 'gold', stock: 'ready', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-graphics-card",
         img: 'assets/products/smc-gold-as-5126gs-tnrt-01-g2.webp', imgSize: [700, 361],
         name: "Supermicro 5U 2-GPU System AS -5126GS-TNRT-01-G2",
         summary: "In-stock Gold Series 5U 2-GPU System (SaaS - Agent Flow AI Inference) with 2× AMD EPYC 9355, 2× NVIDIA RTX PRO 6000 Blackwell Server Edition, 1.5TB DDR5-6400 and 960GB flash storage.",
@@ -861,11 +862,11 @@ window.PRODUCTS = [
             ["Memory", "1.5TB DDR5-6400"],
             ["Networking", "10GbE"],
             ["Form factor", "5U Rackmount"],
-            ["Availability", "In stock, ships in about 2 weeks"]
+            ["Availability", "In stock, ships after GTC approval"]
         ]
     },
     {
-        id: "smc-gold-ars-511gd-nb-lcc-01-g2", brand: 'supermicro', cat: "desktop-ai", series: 'gold', stock: 'order', seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-desktop-tower",
+        id: "smc-gold-ars-511gd-nb-lcc-01-g2", brand: 'supermicro', cat: "desktop-ai", series: 'gold', stock: 'order', gtc: true, seriesGroup: 'enterprise-ai/ai-systems', icon: "ph-desktop-tower",
         img: 'assets/products/smc-gold-ars-511gd-nb-lcc-01-g2.webp', imgSize: [500, 770],
         name: "Supermicro Super AI Station ARS-511GD-NB-LCC-01-G2",
         summary: "Made-to-order Gold Series Super AI Station (AI Agent Development and Deployment) with 1 NVIDIA Grace 72-core ARM Neoverse V2 CPU, 1 NVIDIA Blackwell Ultra (B300) GPU, 748 GB coherent memory and 3.84TB flash storage.",
@@ -875,7 +876,7 @@ window.PRODUCTS = [
             ["Memory", "748 GB of Coherent Memory"],
             ["Networking", "2-port 400GbE & 1-port 10GbE"],
             ["Form factor", "Tower or 5U"],
-            ["Availability", "Pre-order, lead time confirmed with your order"]
+            ["Availability", "Pre-order, ships after GTC approval"]
         ]
     },
     {

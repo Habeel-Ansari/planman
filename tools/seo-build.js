@@ -178,11 +178,12 @@ const seriesLink = (p, esc) => {
 // order with a quantity (order.html) instead of a one-line quote request.
 const STOCK = sandbox.window.STOCK_STATUS || {};
 const stockOf = (p) => (p.stock && STOCK[p.stock] ? p.stock : '');
+const noteOf = (p) => (p.gtc && STOCK[p.stock].gtcNote) || STOCK[p.stock].note;
 const badgeHtml = (p, esc) => p.preorder ? '<span class="badge-new badge-preorder">Pre-booking</span>'
   : stockOf(p) ? `<span class="badge-new badge-${p.stock}">${esc(STOCK[p.stock].badge)}</span>`
   : p.isNew ? '<span class="badge-new">New</span>' : '';
 const stockNote = (p, esc) => stockOf(p)
-  ? `<p class="stock-note stock-${p.stock}"><i class="ph ${p.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc(STOCK[p.stock].note)}</p>` : '';
+  ? `<p class="stock-note stock-${p.stock}"><i class="ph ${p.stock === 'ready' ? 'ph-truck' : 'ph-clock-countdown'}" aria-hidden="true"></i>${esc(noteOf(p))}</p>` : '';
 const orderAdd = (p, esc, big = false) => `<div class="order-add${big ? ' order-add-lg' : ''}" data-order-id="${p.id}" data-order-name="${esc(p.name)}" data-order-stock="${p.stock}" data-order-url="/products/${p.id}.html">`
   + `<div class="qty" role="group" aria-label="Quantity"><button type="button" class="qty-btn" data-qty-step="-1" aria-label="One fewer">&minus;</button>`
   + `<input class="qty-input" type="number" value="1" min="1" max="999" inputmode="numeric" aria-label="Quantity of ${esc(p.name)}">`
