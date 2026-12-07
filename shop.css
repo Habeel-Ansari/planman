@@ -3,7 +3,7 @@
 
 :root {
     --ready: #15803d;
-    --ready-bright: #16a34a;
+    --ready-bright: #15803d;
     --ready-soft: rgba(22, 163, 74, .1);
     --ready-line: rgba(22, 163, 74, .35);
     --order-amber: #b45309;
@@ -28,7 +28,7 @@ html[data-theme="dark"] {
 .stock-note.stock-ready { color: var(--ready) !important; }
 .stock-note.stock-order { color: var(--order-amber) !important; }
 
-.product-card.is-ready { border-color: var(--ready-line); box-shadow: inset 0 3px 0 var(--ready-bright); }
+.product-card.is-ready { border-color: var(--ready-line); }
 .product-card.is-ready:hover { border-color: var(--ready-bright); }
 
 /* ---------- Quantity picker + Add to order ---------- */
@@ -78,7 +78,8 @@ html[data-theme="dark"] {
    scrolls sideways (swipe, trackpad, keyboard or the arrow buttons; main.js runs the arrows and edge fades). */
 .ready-ship { padding: 40px 0 8px; }
 .ready-panel {
-    --accent: #3d8bff; --accent-hover: #63a2ff; --accent-ink: #ffffff; --accent-text: #7db4ff;
+    --accent: #005bb5; --accent-hover: #004b98; --accent-ink: #ffffff; --accent-text: #8dc0ff;
+    --text-3: #b5bac3;
     position: relative; overflow: hidden; border-radius: 32px; padding: clamp(20px, 3.2vw, 44px);
     background:
         radial-gradient(circle at 92% 8%, rgba(61, 139, 255, .30), transparent 48%),
