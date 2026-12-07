@@ -1170,7 +1170,7 @@ window.PRODUCT_DETAILS = {
         sources: [['Supermicro Hyper', 'https://www.supermicro.com/en/products/hyper'], ['H14 Hyper datasheet', 'https://www.supermicro.com/datasheet/h14/datasheet_H14_Hyper.pdf']],
         overview: [
             "Supermicro Hyper is the flagship rackmount family for performance-hungry enterprise workloads. X14 Hyper systems use Intel Xeon 6 processors and H14 Hyper systems use AMD EPYC 9005/9004, in 1U and 2U chassis with tool-less, hot-swappable components.",
-            "With large memory capacity, CXL 2.0 support and extensive storage and I/O expansion, Hyper servers suit virtualization, databases and mission-critical applications, and are part of Supermicro's Data Center Building Block Solutions."
+            "With large memory capacity, CXL 2.0 support and extensive storage and I/O expansion, Hyper servers can host virtual machines, databases and data-intensive applications, and are part of Supermicro's Data Center Building Block Solutions."
         ],
         highlights: [
             ['ph-cpu', 'Latest CPUs', 'Intel Xeon 6 (X14) or AMD EPYC 9005/9004 with up to 192 cores per CPU (H14).'],
