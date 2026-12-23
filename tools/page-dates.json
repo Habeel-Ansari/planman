@@ -1,0 +1,754 @@
+{
+ "/": {
+  "date": "2026-12-06",
+  "hash": "ec659daf39b00883"
+ },
+ "/about.html": {
+  "date": "2026-12-06",
+  "hash": "79f83f30130c0532"
+ },
+ "/contact.html": {
+  "date": "2026-12-06",
+  "hash": "a0e55cd36aa05089"
+ },
+ "/industries.html": {
+  "date": "2026-12-06",
+  "hash": "9a300ec7037cfe1e"
+ },
+ "/products.html": {
+  "date": "2026-12-06",
+  "hash": "40f7218be62cf216"
+ },
+ "/products/ai-laptops.html": {
+  "date": "2026-12-06",
+  "hash": "ec7670322b2ad85a"
+ },
+ "/products/ai-networking.html": {
+  "date": "2026-12-06",
+  "hash": "8bbef08b2943d982"
+ },
+ "/products/ai-software-management.html": {
+  "date": "2026-12-06",
+  "hash": "82de5487b54257a6"
+ },
+ "/products/ai-workstations.html": {
+  "date": "2026-12-06",
+  "hash": "bb477c86e18b7e33"
+ },
+ "/products/asus-acc.html": {
+  "date": "2026-12-06",
+  "hash": "8b2c56919491fb76"
+ },
+ "/products/asus-ai-pod.html": {
+  "date": "2026-12-23",
+  "hash": "7866a97173849d6c"
+ },
+ "/products/asus-ascent-gx10.html": {
+  "date": "2026-12-06",
+  "hash": "027c9e9e6c30514a"
+ },
+ "/products/asus-edge.html": {
+  "date": "2026-12-06",
+  "hash": "c9a06a389c3907d0"
+ },
+ "/products/asus-esc-a8a-e12u.html": {
+  "date": "2026-12-23",
+  "hash": "87d7860fe4ee718f"
+ },
+ "/products/asus-esc4000-e11.html": {
+  "date": "2026-12-23",
+  "hash": "6ed9e4226f7e5a60"
+ },
+ "/products/asus-esc4000a-e12.html": {
+  "date": "2026-12-23",
+  "hash": "5d22bac17ba8c1ad"
+ },
+ "/products/asus-esc8000-e12p.html": {
+  "date": "2026-12-23",
+  "hash": "1320d6a03b234376"
+ },
+ "/products/asus-esc8000a-e13.html": {
+  "date": "2026-12-23",
+  "hash": "8f425bf53c5ac3e4"
+ },
+ "/products/asus-esc8000a-e13x.html": {
+  "date": "2026-12-23",
+  "hash": "900441c7efe1afcf"
+ },
+ "/products/asus-expertcenter-pro-et900n-g3.html": {
+  "date": "2026-12-06",
+  "hash": "1291d7b9019bdfea"
+ },
+ "/products/asus-high-density.html": {
+  "date": "2026-12-23",
+  "hash": "b6cb71202142caca"
+ },
+ "/products/asus-proart-gr1x.html": {
+  "date": "2026-12-06",
+  "hash": "6845eec3d22a7d70"
+ },
+ "/products/asus-rs-series.html": {
+  "date": "2026-12-06",
+  "hash": "69dfef179c090088"
+ },
+ "/products/asus-storage.html": {
+  "date": "2026-12-06",
+  "hash": "0e40c74ee52fa809"
+ },
+ "/products/asus-xa-nb3i-e12.html": {
+  "date": "2026-12-23",
+  "hash": "a8ef27be3d3b367c"
+ },
+ "/products/asus.html": {
+  "date": "2026-12-06",
+  "hash": "7faca311935d0c39"
+ },
+ "/products/asustor-as-120w.html": {
+  "date": "2026-12-06",
+  "hash": "af50ed143f2c527e"
+ },
+ "/products/asustor-as-16gd4.html": {
+  "date": "2026-12-06",
+  "hash": "b16d3945faec1f6f"
+ },
+ "/products/asustor-as-16gd5.html": {
+  "date": "2026-12-06",
+  "hash": "d75c8c1ea763350f"
+ },
+ "/products/asustor-as-16gecd4-u.html": {
+  "date": "2026-12-06",
+  "hash": "a1173eafcf69d1aa"
+ },
+ "/products/asustor-as-16gecd4.html": {
+  "date": "2026-12-06",
+  "hash": "713f8a36311cb88a"
+ },
+ "/products/asustor-as-16gecd5-u.html": {
+  "date": "2026-12-06",
+  "hash": "1a7c2e024cee8343"
+ },
+ "/products/asustor-as-16gecd5.html": {
+  "date": "2026-12-06",
+  "hash": "1ca80d3cee4b7758"
+ },
+ "/products/asustor-as-250w.html": {
+  "date": "2026-12-06",
+  "hash": "97f1a726ee77bef9"
+ },
+ "/products/asustor-as-2gd4.html": {
+  "date": "2026-12-06",
+  "hash": "ede55dfa24205189"
+ },
+ "/products/asustor-as-32gd4.html": {
+  "date": "2026-12-06",
+  "hash": "53be8ac52a5928e1"
+ },
+ "/products/asustor-as-32gd5.html": {
+  "date": "2026-12-06",
+  "hash": "b53cfde39a00b82c"
+ },
+ "/products/asustor-as-32gecd4-u.html": {
+  "date": "2026-12-06",
+  "hash": "ab84a6076982e3e4"
+ },
+ "/products/asustor-as-32gecd4.html": {
+  "date": "2026-12-06",
+  "hash": "6f77fedb970d96a9"
+ },
+ "/products/asustor-as-32gecd5-u.html": {
+  "date": "2026-12-06",
+  "hash": "7ed4a90c62537ed4"
+ },
+ "/products/asustor-as-32gecd5.html": {
+  "date": "2026-12-06",
+  "hash": "d8aae1f1e02ea109"
+ },
+ "/products/asustor-as-48gd5.html": {
+  "date": "2026-12-06",
+  "hash": "f3ba4993856a37e2"
+ },
+ "/products/asustor-as-48gecd5-u.html": {
+  "date": "2026-12-06",
+  "hash": "dc33cc4a71aeef55"
+ },
+ "/products/asustor-as-48gecd5.html": {
+  "date": "2026-12-06",
+  "hash": "c84b722d8f262e1a"
+ },
+ "/products/asustor-as-4gd4.html": {
+  "date": "2026-12-06",
+  "hash": "8fb7f645a03de239"
+ },
+ "/products/asustor-as-65w.html": {
+  "date": "2026-12-06",
+  "hash": "e4bf792fa7acf1de"
+ },
+ "/products/asustor-as-8gd4.html": {
+  "date": "2026-12-06",
+  "hash": "ea68d83bfa6ca87a"
+ },
+ "/products/asustor-as-8gd5.html": {
+  "date": "2026-12-06",
+  "hash": "9eb348774755d491"
+ },
+ "/products/asustor-as-8gecd4-u.html": {
+  "date": "2026-12-06",
+  "hash": "623ad955d32cb486"
+ },
+ "/products/asustor-as-8gecd4.html": {
+  "date": "2026-12-06",
+  "hash": "ecf244e8ebdc2ce9"
+ },
+ "/products/asustor-as-90w.html": {
+  "date": "2026-12-06",
+  "hash": "652a0d37f4361220"
+ },
+ "/products/asustor-as-exfat.html": {
+  "date": "2026-12-06",
+  "hash": "9d45e273e4fbae41"
+ },
+ "/products/asustor-as-hdd25s48.html": {
+  "date": "2026-12-06",
+  "hash": "e81afecde796f7aa"
+ },
+ "/products/asustor-as-hdd35s48.html": {
+  "date": "2026-12-06",
+  "hash": "64337bbc70eb01ad"
+ },
+ "/products/asustor-as-hk1.html": {
+  "date": "2026-12-06",
+  "hash": "c328e14f7566e234"
+ },
+ "/products/asustor-as-rail.html": {
+  "date": "2026-12-06",
+  "hash": "258522b7ba4c4bc9"
+ },
+ "/products/asustor-as-rc13.html": {
+  "date": "2026-12-06",
+  "hash": "f1d2612cb6359635"
+ },
+ "/products/asustor-as-sas8e.html": {
+  "date": "2026-12-06",
+  "hash": "ba9c2239a5987894"
+ },
+ "/products/asustor-as-scl01.html": {
+  "date": "2026-12-06",
+  "hash": "99e9fda34e8d03b3"
+ },
+ "/products/asustor-as-scl04.html": {
+  "date": "2026-12-06",
+  "hash": "70de7a9168ef9056"
+ },
+ "/products/asustor-as-t10g2.html": {
+  "date": "2026-12-06",
+  "hash": "f30d99785014c462"
+ },
+ "/products/asustor-as-t10g3.html": {
+  "date": "2026-12-06",
+  "hash": "79b9066601cb92f7"
+ },
+ "/products/asustor-as-tray-s.html": {
+  "date": "2026-12-06",
+  "hash": "1e836f50bb432401"
+ },
+ "/products/asustor-as-tray.html": {
+  "date": "2026-12-06",
+  "hash": "96f53d92649c673e"
+ },
+ "/products/asustor-as-traylock.html": {
+  "date": "2026-12-06",
+  "hash": "d6b7cd052b2539c2"
+ },
+ "/products/asustor-as-u2-5g.html": {
+  "date": "2026-12-06",
+  "hash": "ee44970b3dc780d9"
+ },
+ "/products/asustor-as-u2-5g2.html": {
+  "date": "2026-12-06",
+  "hash": "e59f912a2930d4aa"
+ },
+ "/products/asustor-as1102tl.html": {
+  "date": "2026-12-06",
+  "hash": "718439298d8dd200"
+ },
+ "/products/asustor-as1104t.html": {
+  "date": "2026-12-06",
+  "hash": "9845bad26682dff5"
+ },
+ "/products/asustor-as1202t.html": {
+  "date": "2026-12-06",
+  "hash": "a3d265d6f7ba0adb"
+ },
+ "/products/asustor-as1204t.html": {
+  "date": "2026-12-06",
+  "hash": "47ae7dd9c833fbb9"
+ },
+ "/products/asustor-as3302t-v2.html": {
+  "date": "2026-12-06",
+  "hash": "fedc5c866666e5b0"
+ },
+ "/products/asustor-as3304t-v2.html": {
+  "date": "2026-12-06",
+  "hash": "dd85fac92fbe25d8"
+ },
+ "/products/asustor-as5004u.html": {
+  "date": "2026-12-06",
+  "hash": "3ebfced6f43736b8"
+ },
+ "/products/asustor-as5202t.html": {
+  "date": "2026-12-06",
+  "hash": "da6731c8f329e8f2"
+ },
+ "/products/asustor-as5304t.html": {
+  "date": "2026-12-06",
+  "hash": "12119905d886ba29"
+ },
+ "/products/asustor-as5402t.html": {
+  "date": "2026-12-06",
+  "hash": "e62013acf3c6eeff"
+ },
+ "/products/asustor-as5404t.html": {
+  "date": "2026-12-23",
+  "hash": "86155b2ec89c2bc6"
+ },
+ "/products/asustor-as6004u.html": {
+  "date": "2026-12-06",
+  "hash": "089d365fc0164a0e"
+ },
+ "/products/asustor-as6504rs-rd.html": {
+  "date": "2026-12-06",
+  "hash": "9a2107ef0f245796"
+ },
+ "/products/asustor-as6508t.html": {
+  "date": "2026-12-06",
+  "hash": "90154e9b66578983"
+ },
+ "/products/asustor-as6510t.html": {
+  "date": "2026-12-06",
+  "hash": "ecda83ccab5e304d"
+ },
+ "/products/asustor-as6512rd.html": {
+  "date": "2026-12-06",
+  "hash": "bd97487c000984ca"
+ },
+ "/products/asustor-as6702t-v2.html": {
+  "date": "2026-12-06",
+  "hash": "b010bd5e74aceac5"
+ },
+ "/products/asustor-as6702t.html": {
+  "date": "2026-12-06",
+  "hash": "5de4352b2afb9c24"
+ },
+ "/products/asustor-as6704t-v2.html": {
+  "date": "2026-12-06",
+  "hash": "5b6b214e0220f0da"
+ },
+ "/products/asustor-as6704t.html": {
+  "date": "2026-12-06",
+  "hash": "3b51a373a2a17d0a"
+ },
+ "/products/asustor-as6706t-v2.html": {
+  "date": "2026-12-06",
+  "hash": "dbaa024c68c2f5c4"
+ },
+ "/products/asustor-as6706t.html": {
+  "date": "2026-12-06",
+  "hash": "a18bc3fc3b220f2a"
+ },
+ "/products/asustor-as6804t.html": {
+  "date": "2026-12-06",
+  "hash": "b1e60f79d5de707a"
+ },
+ "/products/asustor-as6806t.html": {
+  "date": "2026-12-06",
+  "hash": "35e4182623dc2d63"
+ },
+ "/products/asustor-as6808t.html": {
+  "date": "2026-12-06",
+  "hash": "1904b2ea29bd2990"
+ },
+ "/products/asustor-as6810t.html": {
+  "date": "2026-12-06",
+  "hash": "811d567c6f8333f7"
+ },
+ "/products/asustor-as7212rdx.html": {
+  "date": "2026-12-06",
+  "hash": "9a34e3565c9caf8f"
+ },
+ "/products/asustor-as7216rdx.html": {
+  "date": "2026-12-06",
+  "hash": "58c7b8e36ae21e4a"
+ },
+ "/products/asustor-as7224rdx.html": {
+  "date": "2026-12-06",
+  "hash": "e50343309ca32114"
+ },
+ "/products/asustor-asw205t.html": {
+  "date": "2026-12-06",
+  "hash": "fa6a3963466047d8"
+ },
+ "/products/asustor-asw209x.html": {
+  "date": "2026-12-06",
+  "hash": "6cdb7e3edb690259"
+ },
+ "/products/asustor-ax7012r.html": {
+  "date": "2026-12-06",
+  "hash": "3cf1e1e8371ff254"
+ },
+ "/products/asustor-fs6706t.html": {
+  "date": "2026-12-06",
+  "hash": "f67b2a01a24d9fd9"
+ },
+ "/products/asustor-fs6712x.html": {
+  "date": "2026-12-06",
+  "hash": "e404663e2889b9d4"
+ },
+ "/products/asustor-fs6806x.html": {
+  "date": "2026-12-06",
+  "hash": "69343affbc56091e"
+ },
+ "/products/asustor-fs6812x.html": {
+  "date": "2026-12-06",
+  "hash": "fb7001af92881f6a"
+ },
+ "/products/asustor.html": {
+  "date": "2026-12-06",
+  "hash": "597d0b752813c092"
+ },
+ "/products/data-center-gpus.html": {
+  "date": "2026-12-06",
+  "hash": "e13254caa7b6b7ce"
+ },
+ "/products/desktops-client-pcs.html": {
+  "date": "2026-12-06",
+  "hash": "39a5ad3ba923ce93"
+ },
+ "/products/edge-servers.html": {
+  "date": "2026-12-06",
+  "hash": "4a5dc0b96eb8b9ca"
+ },
+ "/products/enterprise-storage.html": {
+  "date": "2026-12-06",
+  "hash": "08da97e9851c4dc2"
+ },
+ "/products/gpu-ai-servers.html": {
+  "date": "2026-12-06",
+  "hash": "256584b64d7b2dd6"
+ },
+ "/products/msi-prestige-n16-flip-ai-plus.html": {
+  "date": "2026-12-06",
+  "hash": "72c8db5639d079ac"
+ },
+ "/products/msi.html": {
+  "date": "2026-12-06",
+  "hash": "26ba03922aa303ae"
+ },
+ "/products/nas-accessories.html": {
+  "date": "2026-12-06",
+  "hash": "5d4e92b3b4dadf4e"
+ },
+ "/products/nas-storage.html": {
+  "date": "2026-12-06",
+  "hash": "a386dfe226a29e62"
+ },
+ "/products/nvidia-ai-enterprise.html": {
+  "date": "2026-12-06",
+  "hash": "164eeefa8b2e7938"
+ },
+ "/products/nvidia-bluefield.html": {
+  "date": "2026-12-06",
+  "hash": "a09aebf6cee5fda6"
+ },
+ "/products/nvidia-connectx-8.html": {
+  "date": "2026-12-06",
+  "hash": "eedf44fbc140f973"
+ },
+ "/products/nvidia-dgx-rubin-nvl8.html": {
+  "date": "2026-12-06",
+  "hash": "c7fe773e080e5786"
+ },
+ "/products/nvidia-dgx-spark.html": {
+  "date": "2026-12-06",
+  "hash": "f5a0f041d842ce1e"
+ },
+ "/products/nvidia-dgx-station.html": {
+  "date": "2026-12-06",
+  "hash": "ae1c624d2d1d8cfc"
+ },
+ "/products/nvidia-dgx-vera-rubin-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "5210125a2940c294"
+ },
+ "/products/nvidia-gb200-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "8f5ed6c9fe411ff0"
+ },
+ "/products/nvidia-gb300-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "72775f8943b09979"
+ },
+ "/products/nvidia-h200-nvl.html": {
+  "date": "2026-12-06",
+  "hash": "38293355e759328c"
+ },
+ "/products/nvidia-hgx-b200.html": {
+  "date": "2026-12-06",
+  "hash": "514dc642adecdf98"
+ },
+ "/products/nvidia-hgx-b300.html": {
+  "date": "2026-12-06",
+  "hash": "d4433084251f5d40"
+ },
+ "/products/nvidia-hgx-rubin-nvl8.html": {
+  "date": "2026-12-06",
+  "hash": "6e445c115c3725c6"
+ },
+ "/products/nvidia-l40s.html": {
+  "date": "2026-12-06",
+  "hash": "846be1f9883036ff"
+ },
+ "/products/nvidia-quantum-x800.html": {
+  "date": "2026-12-06",
+  "hash": "b000be8d1d0f9ab7"
+ },
+ "/products/nvidia-rtx-pro-4500-server.html": {
+  "date": "2026-12-06",
+  "hash": "c08fdc9638144115"
+ },
+ "/products/nvidia-rtx-pro-6000-server.html": {
+  "date": "2026-12-06",
+  "hash": "fa83a9c6d82e5481"
+ },
+ "/products/nvidia-spectrum-x.html": {
+  "date": "2026-12-06",
+  "hash": "935b3802b41d6b4c"
+ },
+ "/products/nvidia-vera-rubin-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "46acf3f8465606ae"
+ },
+ "/products/nvidia-vgpu.html": {
+  "date": "2026-12-06",
+  "hash": "dd9167f2fb835183"
+ },
+ "/products/nvidia.html": {
+  "date": "2026-12-06",
+  "hash": "3e90ed33dd66e19a"
+ },
+ "/products/rack-multi-node-servers.html": {
+  "date": "2026-12-06",
+  "hash": "dfd5c41f5aae01a2"
+ },
+ "/products/rack-scale-ai-systems.html": {
+  "date": "2026-12-06",
+  "hash": "87ec99a3780aaac9"
+ },
+ "/products/smc-cloud-dc.html": {
+  "date": "2026-12-06",
+  "hash": "e1a0687babd7e2c0"
+ },
+ "/products/smc-dcbbs.html": {
+  "date": "2026-12-06",
+  "hash": "302e92426b96ee1d"
+ },
+ "/products/smc-edge.html": {
+  "date": "2026-12-06",
+  "hash": "2acb1d583afaa6f4"
+ },
+ "/products/smc-gb200-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "82764a6717b4232f"
+ },
+ "/products/smc-gb300-nvl72.html": {
+  "date": "2026-12-06",
+  "hash": "10960e33807fa361"
+ },
+ "/products/smc-gold-ars-511gd-nb-lcc-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "0c8b49b35b017ded"
+ },
+ "/products/smc-gold-ars-e103-jonx-h2-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "764966ecf7a720ee"
+ },
+ "/products/smc-gold-as-1015a-mt-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "b948646e6953a685"
+ },
+ "/products/smc-gold-as-1115cs-tnr-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "6bfb3ba6ded0f6cc"
+ },
+ "/products/smc-gold-as-1115cs-tnr-02-g2.html": {
+  "date": "2026-12-23",
+  "hash": "5467ca95e797d800"
+ },
+ "/products/smc-gold-as-1126hs-tn-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "d5a704814ac06e41"
+ },
+ "/products/smc-gold-as-2015cs-tnr-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "d5facb1f5fb772ec"
+ },
+ "/products/smc-gold-as-2115hs-tnr-02-g2.html": {
+  "date": "2026-12-23",
+  "hash": "c2a01abcd5d5442e"
+ },
+ "/products/smc-gold-as-2126hs-tn-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "bb6f41f3c9ca4f0e"
+ },
+ "/products/smc-gold-as-3015mr-h8tnr-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "a19dc453f222dcea"
+ },
+ "/products/smc-gold-as-5126gs-tnrt-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "ab18c201000970cf"
+ },
+ "/products/smc-gold-as-8126gs-nb3rt-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "1bb3708388862466"
+ },
+ "/products/smc-gold-as-c521d-11302u.html": {
+  "date": "2026-12-06",
+  "hash": "6c84c5fc6a11f169"
+ },
+ "/products/smc-gold-as-c521d-21101u.html": {
+  "date": "2026-12-06",
+  "hash": "464053f4c8e4a0c3"
+ },
+ "/products/smc-gold-as-c521d-31101u.html": {
+  "date": "2026-12-06",
+  "hash": "50216afd4ee69476"
+ },
+ "/products/smc-gold-as-e300-14gr-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "5d1c437da209548a"
+ },
+ "/products/smc-gold-asg-2015s-e1cr24l-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "1a6d7586a32850bb"
+ },
+ "/products/smc-gold-sbi-612b-1ne34-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "6555ab2903a957a9"
+ },
+ "/products/smc-gold-ssg-542b-de1cr90-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "18ebcbff05b0a9fc"
+ },
+ "/products/smc-gold-sys-111ad-hn2-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "42a5e05c245b1d2d"
+ },
+ "/products/smc-gold-sys-112h-tn-02-g2.html": {
+  "date": "2026-12-23",
+  "hash": "600125c511824e0a"
+ },
+ "/products/smc-gold-sys-212gb-fnr-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "7d9a4a717ca924f3"
+ },
+ "/products/smc-gold-sys-222h-tn-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "275fff2ebdffa6e7"
+ },
+ "/products/smc-gold-sys-422ga-nrt-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "fb888e0ebc259a77"
+ },
+ "/products/smc-gold-sys-422ga-nrt-02-g2.html": {
+  "date": "2026-12-23",
+  "hash": "1357100a1baeb0e5"
+ },
+ "/products/smc-gold-sys-511e-wr-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "ee28ea62accd5d4f"
+ },
+ "/products/smc-gold-sys-822gs-nb3rt-01-g2.html": {
+  "date": "2026-12-23",
+  "hash": "5e62e0f9a6bac02d"
+ },
+ "/products/smc-gold-sys-822gs-nb3rt-02-g2.html": {
+  "date": "2026-12-23",
+  "hash": "e011dc21a7860b5d"
+ },
+ "/products/smc-gold-sys-c542i-11302u.html": {
+  "date": "2026-12-23",
+  "hash": "7107dadfd70cc0ff"
+ },
+ "/products/smc-gold-sys-e300-14ar-01-g2.html": {
+  "date": "2026-12-06",
+  "hash": "41ee36597dfce533"
+ },
+ "/products/smc-hgx-b200-air.html": {
+  "date": "2026-12-06",
+  "hash": "b579d45ea925a764"
+ },
+ "/products/smc-hgx-b200-lc.html": {
+  "date": "2026-12-06",
+  "hash": "f5925820ef417f24"
+ },
+ "/products/smc-hgx-b300-4u-lc.html": {
+  "date": "2026-12-06",
+  "hash": "c53e6014b15e21a7"
+ },
+ "/products/smc-hgx-b300-8u.html": {
+  "date": "2026-12-06",
+  "hash": "2bbb7a54fc683380"
+ },
+ "/products/smc-hgx-b300-orv3.html": {
+  "date": "2026-12-06",
+  "hash": "0f9dc579dcc7ef9a"
+ },
+ "/products/smc-hyper.html": {
+  "date": "2026-12-06",
+  "hash": "b9e7522d2f4f1092"
+ },
+ "/products/smc-networking.html": {
+  "date": "2026-12-06",
+  "hash": "7fd54b4f3f6d6173"
+ },
+ "/products/smc-petascale.html": {
+  "date": "2026-12-06",
+  "hash": "d4066f03d20d16fc"
+ },
+ "/products/smc-rtx-pro-server.html": {
+  "date": "2026-12-06",
+  "hash": "74080b3fb932c0ce"
+ },
+ "/products/smc-super-ai-station.html": {
+  "date": "2026-12-06",
+  "hash": "489903dae4b78ef9"
+ },
+ "/products/smc-superblade.html": {
+  "date": "2026-12-06",
+  "hash": "8aae5f2ec229c47c"
+ },
+ "/products/smc-top-loading.html": {
+  "date": "2026-12-06",
+  "hash": "8496e0e9a7613e9f"
+ },
+ "/products/smc-twin.html": {
+  "date": "2026-12-06",
+  "hash": "0f9759e2478cae76"
+ },
+ "/products/supermicro-gold-series.html": {
+  "date": "2026-12-06",
+  "hash": "0809f6717d64f9cc"
+ },
+ "/products/supermicro.html": {
+  "date": "2026-12-06",
+  "hash": "998b1646d6057e74"
+ },
+ "/services.html": {
+  "date": "2026-12-06",
+  "hash": "3bd37472485a2399"
+ },
+ "/solutions.html": {
+  "date": "2026-12-06",
+  "hash": "8916de34b74de07b"
+ }
+}
