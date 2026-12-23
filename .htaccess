@@ -19,6 +19,15 @@ ErrorDocument 404 /404.html
     # Build tooling and backend source are not part of the website
     RewriteRule ^(tools|form-backend)(/|$) - [R=404,L]
     RewriteRule ^README[^/]*\.md$ - [R=404,L]
+
+    # /products/ has no index of its own: send it to the catalog instead of a 403
+    RewriteRule ^products/?$ /products.html [R=301,L]
+
+    # Addresses typed or linked without .html (/about, /products/asustor) go to the real page
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+    RewriteRule ^([\w/-]+?)/?$ /$1.html [R=301,L]
 </IfModule>
 
 <IfModule mod_mime.c>
